@@ -1,0 +1,10 @@
+HUICHENG V5.5 — VISOR CON EFECTO CRISTAL
+
+Abre index.html en el navegador y entra en Productos.
+Haz clic sobre cualquier fotografía para verla ampliada.
+La ventana ahora tiene fondo de cristal ahumado, iluminación suave y producto destacado.
+Arrastra para inclinar, gira la rueda del mouse para acercar y haz doble clic para restablecer.
+
+Se conservaron las ocho páginas, el diseño general, los filtros, el menú, el cursor animado y la pantalla de carga.
+Algunas fotografías de productos dependen de la web de HUICHENG; necesitarás Internet para verlas.
+Nota: el giro es un efecto de inclinación sobre fotos 2D; no es una rotación 360 real.

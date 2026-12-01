@@ -1,0 +1,157 @@
+/* HUICHENG V5.5 — visor con cristal ahumado.
+   Diseño de modal únicamente; preserva catálogo, navegación y gestos existentes. */
+.hc52-dialog {
+  width: min(1120px, calc(100vw - 42px));
+  max-width: calc(100vw - 42px);
+  max-height: calc(100dvh - 34px);
+  border: 0;
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+  color: #f7f8f7;
+  border-radius: 14px;
+}
+.hc52-dialog::backdrop {
+  background: radial-gradient(ellipse at 60% 42%, rgba(82,26,37,.20), transparent 52%), rgba(5,8,10,.75);
+  -webkit-backdrop-filter: blur(16px) saturate(.8);
+  backdrop-filter: blur(16px) saturate(.8);
+}
+.hc52-dialog[open] { animation: hc55-appear .32s cubic-bezier(.2,.72,.2,1) both; }
+@keyframes hc55-appear {
+  from { opacity:0; transform: translateY(12px) scale(.985); }
+  to { opacity:1; transform:translateY(0) scale(1); }
+}
+.hc52-dialog-inner {
+  overflow: auto;
+  background: rgba(17,22,25,.91);
+  -webkit-backdrop-filter: blur(25px) saturate(1.08);
+  backdrop-filter: blur(25px) saturate(1.08);
+  border: 1px solid rgba(217,224,224,.20);
+  border-top: 2px solid #AE192F;
+  border-radius: 14px;
+  box-shadow: 0 38px 115px rgba(0,0,0,.56), 0 0 0 1px rgba(255,255,255,.04) inset,
+    0 0 55px rgba(174,25,47,.065);
+  max-height: calc(100dvh - 34px);
+}
+.hc52-dialog-header {
+  padding: 16px 22px;
+  min-height: 64px;
+  background: rgba(14,19,22,.67);
+  border-bottom: 1px solid rgba(230,237,237,.13);
+}
+.hc52-dialog-header strong {
+  font-family: Manrope,Arial,sans-serif;
+  font-size: clamp(16px,1.7vw,20px);
+  font-weight: 750;
+  letter-spacing: -.02em;
+  color: #f6f7f6;
+}
+.hc52-dialog-header button {
+  width: 38px; height: 38px;
+  border: 1px solid rgba(235,240,239,.24);
+  border-radius: 50%;
+  background: rgba(255,255,255,.045);
+  color: #f9faf9;
+  font-size: 17px;
+  line-height: 1;
+  transition: background .2s ease,border-color .2s ease, transform .2s ease;
+}
+.hc52-dialog-header button:hover,.hc52-dialog-header button:focus-visible {
+  background: rgba(174,25,47,.26);
+  border-color: #AE192F;
+  transform: rotate(90deg);
+}
+.hc52-dialog-image {
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: min(76dvh, 760px, max(140px, calc(100dvh - 178px)));
+  flex: none;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 50% 44%, #454b50 0%, #282e33 48%, #13181c 100%);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  perspective: 1350px;
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+.hc52-dialog-image::before,
+.hc52-dialog-image::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+}
+.hc52-dialog-image::before {
+  inset: 0;
+  box-shadow: inset 0 0 65px rgba(3,8,10,.24);
+}
+.hc52-dialog-image::after {
+  inset: 0;
+  background: linear-gradient(90deg, rgba(174,25,47,.45), rgba(174,25,47,0) 23%) 0 100%/100% 2px no-repeat;
+  opacity: .65;
+}
+.hc52-dialog-image img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  z-index: 1;
+  width: 90%; height: 92%;
+  max-width: none; max-height: none;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,.4));
+  user-select:none;
+  pointer-events:none;
+  transform-origin:center;
+  transform: translate3d(var(--product-pan-x,0px),var(--product-pan-y,0px),0px)
+    rotateX(var(--product-tilt-x,0deg)) rotateY(var(--product-tilt-y,0deg)) scale(var(--product-scale,1));
+  transition: transform .16s ease-out;
+  will-change: transform;
+}
+.hc52-dialog-image img[hidden] {display:none;}
+.hc52-dialog-image.is-dragging {cursor: grabbing;}
+.hc52-dialog-image.is-dragging img {transition:none;}
+.hc52-dialog-image:focus-visible {outline: 2px solid #AE192F;outline-offset:-2px;}
+.hc52-dialog-image:has(img.hc52-failed) {background:rgba(221,225,223,.93)}
+.hc52-dialog-error {position:relative;z-index:3;color:#394244}
+.hc52-dialog-footer {
+  min-height:55px;
+  background: rgba(13,19,21,.82);
+  border-top: 1px solid rgba(232,236,235,.12);
+  padding: 13px 23px;
+  display:flex;align-items:center;justify-content:space-between;
+  color:#b1bcba;
+  font-size: 11px;
+  letter-spacing:.005em;
+  gap:18px;
+}
+.hc52-dialog-footer a {
+  color:#f8f9f9;
+  font-size:12px;
+  font-weight:750;
+  text-decoration:none;
+  letter-spacing:.035em;
+  white-space:nowrap;
+  border-bottom:1px solid rgba(174,25,47,.8);
+  padding-bottom:3px;
+}
+.hc52-dialog-footer a:hover,.hc52-dialog-footer a:focus-visible {color:#fff;border-color:#f4b4be}
+@media (max-width:760px) {
+  .hc52-dialog{width:calc(100vw - 18px);max-width:calc(100vw - 18px);max-height:calc(100dvh - 18px)}
+  .hc52-dialog-inner{max-height:calc(100dvh - 18px);border-radius:10px}
+  .hc52-dialog-header{padding:10px 14px;min-height:54px}
+  .hc52-dialog-image{height:min(72dvh, 660px, max(140px, calc(100dvh - 136px)))}
+  .hc52-dialog-image img{width:92%;height:90%}
+  .hc52-dialog-footer{padding:12px 15px;min-height:46px;justify-content:flex-end}
+  .hc52-dialog-footer span{display:none}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hc52-dialog[open]{animation:none}
+  .hc52-dialog-image img {transition:none!important;transform:translate3d(var(--product-pan-x,0px),var(--product-pan-y,0px),0px) scale(var(--product-scale,1))}
+  .hc52-dialog-header button {transition:none!important}
+}

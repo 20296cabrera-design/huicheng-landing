@@ -1,50 +1,67 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090b0c"><meta name="description" content="HUICHENG · Servicios · Manufactura, marcas, abastecimiento y comercio internacional."><title>Servicios | HUICHENG — Global Partners</title><link rel="icon" type="image/png" href="assets/huicheng-02.png"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="pantalla-carga.css"><link rel="stylesheet" href="transicion-menu.css"><script>(function(){
-  'use strict';
-  var key = 'huicheng:skip-preloader-next';
-  var current = location.pathname + location.search;
-  var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]);
-  var type = nav ? nav.type : (performance.navigation && performance.navigation.type === 1 ? 'reload' : 'navigate');
-  var fromLink = false;
-  try {
-    var saved = JSON.parse(sessionStorage.getItem(key) || 'null');
-    sessionStorage.removeItem(key);
-    fromLink = !!(saved && saved.url === current && Date.now() - saved.time < 120000);
-  } catch (_) {}
-
-  // Respaldo en navegación local (file://), donde el almacenamiento puede variar.
-  var params = new URLSearchParams(location.search);
-  if (params.has('hc-internal')) {
-    fromLink = true;
-    params.delete('hc-internal');
-    try {
-      var clean = location.pathname + (params.toString() ? '?' + params : '') + location.hash;
-      history.replaceState(history.state, '', clean);
-    } catch (_) {}
-  }
-
-  // F5/Ctrl+R siempre muestra la animación, incluso después de cambiar de página.
-  if (type === 'reload' || (type !== 'back_forward' && !fromLink)) {
-    document.documentElement.classList.add('hc-preload');
-  } else if (fromLink && type !== 'reload') {
-    // Navegación interna: animar suavemente la entrada, sin pantalla de carga.
-    document.documentElement.classList.add('hc-nav-arrival');
-  }
-})();</script></head><body class="is-subpage"><div id="hc-preloader" class="hc-preloader" role="status" aria-live="polite" aria-label="Cargando HUICHENG">
-  <div class="hc-preloader__half hc-preloader__half--left" aria-hidden="true"></div>
-  <div class="hc-preloader__half hc-preloader__half--right" aria-hidden="true"></div>
-  <div class="hc-preloader__grid" aria-hidden="true"></div>
-  <div class="hc-preloader__scan" aria-hidden="true"></div>
-  <div class="hc-preloader__ghost" aria-hidden="true">HUICHENG</div>
-  <div class="hc-preloader__orbit hc-preloader__orbit--outer" aria-hidden="true"></div>
-  <div class="hc-preloader__orbit hc-preloader__orbit--inner" aria-hidden="true"></div>
-  <div class="hc-preloader__top"><span class="hc-preloader__indicator">HUICHENG / GLOBAL PARTNERS</span><span>EST. 2017 · GUANGZHOU</span></div>
-  <div class="hc-preloader__center">
-    <span class="hc-preloader__eyebrow">ORIGEN · VISIÓN · DESTINO</span>
-    <div class="hc-preloader__logo-frame"><img class="hc-preloader__logo" src="assets/huicheng-02.png" alt="HUICHENG" width="360" height="124"></div>
-    <span class="hc-preloader__tagline">CONECTANDO EL MUNDO</span>
-    <div class="hc-preloader__route" aria-hidden="true"><span class="hc-preloader__route-marker">GUANGZHOU</span><span class="hc-preloader__route-line"></span><span class="hc-preloader__route-marker">GLOBAL</span></div>
-    <div class="hc-preloader__track" aria-hidden="true"><span class="hc-preloader__fill"></span></div>
-    <div class="hc-preloader__progress"><span class="hc-preloader__phase">INICIANDO EXPERIENCIA</span><strong class="hc-preloader__number" aria-hidden="true"><span class="hc-preloader__number-value">00</span><small>%</small></strong></div>
-  </div>
-  <div class="hc-preloader__bottom"><span>MANUFACTURA <b>·</b> ABASTECIMIENTO <b>·</b> COMERCIO GLOBAL</span><span>CN — GLOBAL / 2026</span></div>
-</div><a class="skip-link" href="#contenido">Saltar al contenido</a><div class="site-shell"><header class="header"><div class="nav-wrap"><a aria-label="HUICHENG — Inicio" class="brand" href="index.html"><img alt="HUICHENG" src="assets/huicheng-02.png"/></a><nav aria-label="Navegación principal" class="nav" id="main-navigation"><a class="" href="index.html">Inicio</a><a class="" href="nosotros.html">Nosotros</a><a aria-current="page" class="nav-active" href="servicios.html">Servicios</a><a class="" href="marcas.html">Marcas</a><a class="" href="global.html">Global</a><a class="" href="contacto.html">Contacto</a></nav><a class="header-cta" href="contacto.html">Hablemos <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><button aria-controls="main-navigation" aria-label="Abrir menú" class="menu-toggle" type="button"><span></span><span></span></button></div><div aria-hidden="true" class="reading-progress"></div></header><main id="contenido"><section class="subhero" id="servicio" aria-labelledby="sub-title"><div class="subhero-photo" style="background-image:url('assets/hero-industry.png')" aria-hidden="true" data-parallax="0.08"></div><div class="subhero-dark" aria-hidden="true"></div><div class="subhero-grid" aria-hidden="true"></div><div class="container subhero-inner"><div class="subhero-content"><div class="hero-eyebrow hero-enter"><span class="live-dot"></span>HUICHENG / GLOBAL PARTNERS / 03 / SERVICIOS</div><h1 id="sub-title" class="hero-enter hero-enter--2">DE LAS FÁBRICAS<br><em>A CADA MERCADO.</em></h1><p class="hero-enter hero-enter--3">Manufactura, abastecimiento, calidad y exportación dentro de una operación integrada.</p><div class="subhero-crumb hero-enter hero-enter--4"><a href="index.html">INICIO</a><span>/</span><span>03 / SERVICIOS</span></div></div><span class="subhero-num">SERVICIO / 2026</span></div></section><section class="services section" id="servicios"><div class="container"><div class="section-heading reveal"><div><div class="section-label"><span></span>Capacidades</div><h2>Una operación completa, de origen a destino.</h2></div><p>Integramos las etapas clave de la cadena para que nuestros aliados puedan crecer con respaldo, claridad y control.</p></div><div class="service-grid"><article class="service-card reveal"><div class="service-photo"><img alt="" loading="lazy" src="assets/hero-industry.png"/><span>01</span><div class="service-icon-wrap"><svg aria-hidden="true" class="service-icon" viewbox="0 0 24 24"><path d="M4 20V9l6 3V8l6 3V4h4v16H4Z"></path><path d="M8 16h1m3 0h1m3 0h1"></path></svg></div></div><div class="service-body"><h3>Manufactura</h3><p>Desarrollo y producción con una red especializada, orientada a la calidad, el rendimiento y la consistencia.</p><a aria-label="Consultar sobre Manufactura" href="contacto.html">Consultar servicio <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><i class="service-line service-line--1"></i></article><article class="service-card reveal"><div class="service-photo"><img alt="" loading="lazy" src="assets/company-team.png"/><span>02</span><div class="service-icon-wrap"><svg aria-hidden="true" class="service-icon" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"></circle><path d="m15 15 5 5M4 20h6"></path></svg></div></div><div class="service-body"><h3>Abastecimiento</h3><p>Selección de productos y proveedores para construir un portafolio competitivo y responder a cada mercado.</p><a aria-label="Consultar sobre Abastecimiento" href="contacto.html">Consultar servicio <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><i class="service-line service-line--2"></i></article><article class="service-card reveal service-card--quality"><div class="service-photo"><img alt="" loading="lazy" src="assets/xuri-products.png"/><div aria-hidden="true" class="quality-overlay"><span>CONTROL / CALIDAD</span><strong>QC<span>+</span></strong><i></i><small>VERIFICACIÓN · SEGUIMIENTO</small></div><span>03</span><div class="service-icon-wrap"><svg aria-hidden="true" class="service-icon" viewbox="0 0 24 24"><path d="M12 3 5 6v5c0 4.7 2.8 8 7 10 4.2-2 7-5.3 7-10V6l-7-3Z"></path><path d="m9 12 2 2 4-5"></path></svg></div></div><div class="service-body"><h3>Calidad y auditoría</h3><p>Verificación de estándares y seguimiento antes de que cada producto llegue a manos de nuestros aliados.</p><a aria-label="Consultar sobre Calidad y auditoría" href="contacto.html">Consultar servicio <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><i class="service-line service-line--3"></i></article><article class="service-card reveal"><div class="service-photo"><img alt="" loading="lazy" src="assets/office-1.png"/><span>04</span><div class="service-icon-wrap"><svg aria-hidden="true" class="service-icon" viewbox="0 0 24 24"><path d="M4 17c2 2 4 2 6 0 2 2 4 2 6 0 1.3 1.3 2.7 1.8 4 1.3"></path><path d="m5 14 2-7h10l2 7M9 7V4h6v3m-8 4h10"></path></svg></div></div><div class="service-body"><h3>Logística y exportación</h3><p>Coordinación comercial y logística desde Guangzhou hacia distribuidores en distintas regiones del mundo.</p><a aria-label="Consultar sobre Logística y exportación" href="contacto.html">Consultar servicio <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><i class="service-line service-line--4"></i></article></div></div></section><section class="process-v3 section"><div class="container"><div class="section-heading reveal"><div><div class="section-label"><span></span>UN FLUJO CLARO</div><h2>Coordinación en cada etapa.</h2></div><p>Un recorrido conceptual de trabajo, desde la necesidad comercial hasta el acompañamiento al aliado.</p></div><div class="process-grid"><article class="reveal"><span>01</span><h3>Escuchar</h3><p>Comprender necesidades de productos y mercados.</p></article><article class="reveal"><span>02</span><h3>Coordinar</h3><p>Articular selección, producción y abastecimiento.</p></article><article class="reveal"><span>03</span><h3>Verificar</h3><p>Trabajar con estándares y seguimiento de calidad.</p></article><article class="reveal"><span>04</span><h3>Conectar</h3><p>Apoyar la operación comercial y logística.</p></article></div></div></section><section aria-labelledby="journey-title" class="journey"><div aria-hidden="true" class="journey-bg parallax-media" data-parallax="0.13"></div><div aria-hidden="true" class="journey-shade"></div><div class="container journey-inner"><div class="journey-top reveal"><div class="section-label section-label--light"><span></span>De origen a destino</div><div class="journey-counter">OPERACIÓN INTERNACIONAL <span>→</span> UNA MISMA VISIÓN</div></div><h2 class="journey-title reveal" id="journey-title">Cada conexión.<br/><em>Una oportunidad.</em></h2><div class="journey-steps"><article class="journey-step reveal"><span>01</span><strong>Origen</strong><p>Coordinamos manufactura y proveedores para responder con consistencia.</p><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></article><article class="journey-step reveal"><span>02</span><strong>Control</strong><p>Cuidamos los procesos, la calidad y el seguimiento en cada etapa.</p><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></article><article class="journey-step reveal"><span>03</span><strong>Destino</strong><p>Conectamos logística, marcas y mercados a través de una red global.</p><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></article></div></div></section><section class="home-end"><div class="container home-end-inner reveal"><div><span>EL SIGUIENTE MERCADO COMIENZA AQUÍ.</span><h2>HABLEMOS DE LO QUE SIGUE.</h2></div><a href="contacto.html" class="button button--glass">CONTACTAR HUICHENG ↗</a></div></section></main><footer class="footer"><div class="container"><div class="footer-top"><a aria-label="HUICHENG — Volver al inicio" class="footer-brand" href="index.html"><img alt="HUICHENG" loading="lazy" src="assets/huicheng-02.png"/></a><p>Manufactura, abastecimiento y comercio internacional.</p><a class="back-top" href="index.html">Volver arriba <span>↑</span></a></div><div class="footer-links"><div><span>Navegación</span><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Servicios</a><a href="marcas.html">Marcas</a><a href="global.html">Global</a><a href="contacto.html">Contacto</a></div><div><span>Marcas</span><a href="marcas.html">XURI MOTOS</a><a href="marcas.html">ORIJINARU</a><a href="marcas.html">HORUX</a><a href="marcas.html">ACCEXURI</a></div><div><span>Contacto</span><a href="mailto:huicheng_group@outlook.com">Correo electrónico</a><a href="tel:+8618102513690">Llamar a HUICHENG</a><a href="https://huicheng-global.com" rel="noreferrer" target="_blank">Sitio oficial</a></div><div class="footer-statement"><span>总部 · 中国广州</span><strong>Guangzhou to the world.</strong></div></div><div class="footer-bottom"><span>© 2026 HUICHENG. Todos los derechos reservados.</span><span>Guangzhou · China</span></div></div></footer></div><script src="interacciones.js" defer></script><script src="pantalla-carga.js" defer></script><script src="transicion-menu.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#111417" name="theme-color"/><meta content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales." name="description"/><link href="assets/huicheng-02.png" rel="icon" type="image/png"/><title>Soluciones | HUICHENG</title><script>(function(){
+  // Keep the loader on a new visit and F5, not on browser Back/Forward.
+  var entry=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+  var navType=entry&&entry.type;
+  if(!navType&&performance.navigation){navType=performance.navigation.type===2?'back_forward':performance.navigation.type===1?'reload':'navigate';}
+  var reload=navType==='reload',backForward=navType==='back_forward';
+  var priorState=history.state&&typeof history.state==='object'?history.state:{};
+  var alreadyVisited=priorState.__hcHistoryEntrySeen===true;
+  var internal=false;
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.get('hc-internal')==='1'&&!reload){
+      internal=true;
+      q.delete('hc-internal');
+      try{history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch(e){}
+    }
+  }catch(e){}
+  try{
+    var last=JSON.parse(sessionStorage.getItem('hc-v3-nav')||'null');
+    if(last&&last.to===location.pathname&&Date.now()-last.ts<12000&&!reload)internal=true;
+  }catch(e){}
+  var skipIntro=!reload&&(internal||backForward||alreadyVisited);
+  window.__hcInternalEntry=skipIntro;
+  if(skipIntro&&(internal||backForward||alreadyVisited))document.documentElement.classList.add('hc-nav-arrival');
+  if(!skipIntro)document.documentElement.classList.add('hc-intro');
+  try{
+    var state=history.state&&typeof history.state==='object'?history.state:{};
+    if(state.__hcHistoryEntrySeen!==true){
+      history.replaceState(Object.assign({},state,{__hcHistoryEntrySeen:true}),'',location.href);
+    }
+  }catch(e){}
+})();</script><link href="styles.css" rel="stylesheet"/><link rel="stylesheet" href="efectos-3d.css"><link rel="stylesheet" href="v48-experiencias.css"><link rel="stylesheet" href="hc49-mejoras.css"><link rel="stylesheet" href="hc-transiciones.css"><link rel="stylesheet" href="hc50-catalogo.css"><link rel="stylesheet" href="hc51-cleanup.css"/></head><body><a class="skip" href="#contenido">Saltar al contenido</a><div aria-label="Cargando HUICHENG" aria-live="off" class="loader loader-premium" role="status">
+<div aria-hidden="true" class="loader-globe"></div>
+<div aria-hidden="true" class="loader-waves"></div>
+<div aria-hidden="true" class="loader-orbit loader-orbit-a"></div>
+<div aria-hidden="true" class="loader-orbit loader-orbit-b"></div>
+<span aria-hidden="true" class="loader-signal loader-signal-1"></span>
+<span aria-hidden="true" class="loader-signal loader-signal-2"></span>
+<span aria-hidden="true" class="loader-signal loader-signal-3"></span>
+<div class="loader-premium-content">
+<div class="loader-eyebrow"><i aria-hidden="true"></i>GLOBAL PARTNERS / HUICHENG<i aria-hidden="true"></i></div>
+<img alt="HUICHENG — 辉程贸易" class="loader-brand" fetchpriority="high" height="171" src="assets/huicheng-logo-negativo-carga.png" width="520"/>
+<p class="loader-tagline">DE ORIGEN A MERCADO</p>
+<div class="loader-progress-row"><div aria-hidden="true" class="loader-track"><span class="loader-fill"></span></div><span aria-label="Progreso de la presentación" class="loader-percent">0%</span></div>
+<div aria-hidden="true" class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+</div><header class="site-header"><div class="wrap header-inner"><a aria-label="HUICHENG: inicio" class="logo" href="index.html"><img alt="HUICHENG" src="assets/huicheng-02.png"/></a><nav aria-label="Navegación principal" class="nav" id="nav-principal"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a aria-current="page" href="servicios.html">Soluciones</a><a href="marcas.html">Marcas</a><a href="productos.html">Productos</a><a href="global.html">Global</a><a href="contacto.html">Contacto</a></nav><a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a><button aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-btn"><i></i><i></i><i></i></button></div><div aria-hidden="true" class="scroll-line"></div></header><main id="contenido"><section class="page-hero"><div class="wrap"><span class="eyebrow light">02 / HUICHENG GLOBAL PARTNERS</span><h1>OPERACIONES QUE<br/><em>CONECTAN VALOR.</em></h1><p>Desde el origen productivo hasta el mercado: una plataforma corporativa integrada.</p></div><span aria-hidden="true" class="side-number">02</span></section><section class="section"><div class="wrap"><div class="head-pair"><div><span class="eyebrow">MODELO DE OPERACIÓN</span><h2>TRES ETAPAS.<br/>UNA <span class="red">ESTRATEGIA.</span></h2></div><p>Los tres pilares del isotipo representan la conexión entre manufactura, operación y mercados.</p></div><div class="solution-row reveal" id="fabricas"><span class="idx">01</span><h3>FÁBRICAS ↗</h3><p>Gestión de relaciones de manufactura y control de producción desde el origen, como base del abastecimiento internacional.</p></div><div class="solution-row reveal" id="plataforma"><span class="idx">02</span><h3>PLATAFORMA ↗</h3><p>Integración de procesos, auditoría de mercadería, coordinación logística y optimización de la cadena de valor.</p></div><div class="solution-row reveal" id="mercados"><span class="idx">03</span><h3>MERCADOS ↗</h3><p>Conexión con distribuidores, importadores y redes comerciales mediante un portafolio estructurado de marcas.</p></div></div></section><section aria-labelledby="hc45-process-title" class="hc45-process" id="proceso-operativo">
+<div class="wrap hc45-process-grid">
+<div class="hc45-process-left reveal"><span class="eyebrow light">DEL ORIGEN A LOS MERCADOS</span><h2 id="hc45-process-title">ASÍ SE ARTICULA<br/>LA <em>OPERACIÓN.</em></h2><p>Conoce cómo conectamos la manufactura, el control de calidad y la operación comercial.</p><span class="hc45-process-origin">FABRICACIÓN · CONTROL · LOGÍSTICA · MERCADOS</span></div>
+<div class="hc45-process-right reveal">
+<div aria-label="Etapas del proceso corporativo" class="hc45-step-controls" role="tablist">
+<button aria-controls="hc45-process-panel" aria-selected="true" class="hc45-step" data-hc45-step="0" id="hc45-tab-0" role="tab" type="button"><span>01</span><strong>Origen</strong></button>
+<button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="1" id="hc45-tab-1" role="tab" tabindex="-1" type="button"><span>02</span><strong>Control</strong></button>
+<button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="2" id="hc45-tab-2" role="tab" tabindex="-1" type="button"><span>03</span><strong>Logística</strong></button>
+<button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="3" id="hc45-tab-3" role="tab" tabindex="-1" type="button"><span>04</span><strong>Mercados</strong></button>
+</div>
+<div aria-labelledby="hc45-tab-0" class="hc45-process-panel" id="hc45-process-panel" role="tabpanel" tabindex="0">
+<div class="hc45-process-panel-top"><span data-hc45-phase="">01 / MANUFACTURA</span><span aria-hidden="true" class="hc45-panel-graphic">01—04</span></div>
+<h3 data-hc45-title="">GESTIÓN DESDE EL ORIGEN</h3>
+<p data-hc45-description="">Relación directa con fabricantes y control de la manufactura desde el punto de origen.</p>
+<a data-hc45-link="" href="contacto.html?tipo=consulta&amp;etapa=origen">CONVERSAR SOBRE ESTA ETAPA <span>↗</span></a>
+<div aria-hidden="true" class="hc45-phase-progress"><span data-hc45-bar=""></span></div>
+</div>
+</div>
+</div>
+</section><section class="global-teaser"><div class="wrap editorial-split"><div class="photo-frame reveal"><img alt="Mapa ilustrativo del contexto internacional" src="assets/mapa-mundo.svg"/></div><div class="reveal"><span class="eyebrow">PLATAFORMA INTEGRAL</span><h2>EL ALCANCE ES<br/><span class="red">UNA OPERACIÓN.</span></h2><p>Integramos marcas, manufactura, abastecimiento y exportación en una operación global.</p><a class="text-arrow" href="global.html">CONOCER NUESTRA PRESENCIA <span>↗</span></a></div></div></section><section class="closing"><div class="wrap"><div><span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span><h2>CONECTEMOS<br/>OPORTUNIDADES.</h2></div><div><p>Conversemos sobre operaciones, marcas y oportunidades de colaboración.</p><a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a></div></div></section></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><img alt="HUICHENG" class="footer-logo" src="assets/huicheng-02.png"/><p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p><span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span></div><div class="footer-nav"><strong>EXPLORA</strong><a href="nosotros.html">Nosotros</a><a href="servicios.html">Soluciones</a><a href="marcas.html">Marcas</a><a href="productos.html">Productos</a><a href="global.html">Presencia global</a></div><div class="footer-nav"><strong>CONOCE MÁS</strong><a href="contacto.html">Contacto</a><a href="index.html">Volver al inicio</a><a href="productos.html">Catálogo de productos</a></div></div><div class="footer-bottom"><span>© 2026 HUICHENG. Todos los derechos reservados.</span><span>Manufactura · Abastecimiento · Operaciones internacionales</span></div></div></footer><script defer="" src="app.js"></script><script src="efectos-3d.js" defer></script><script src="v48-experiencias.js" defer></script><script src="hc49-visor.js" defer></script><script src="hc49-cursor.js" defer></script></body></html>

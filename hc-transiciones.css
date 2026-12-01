@@ -1,0 +1,57 @@
+/* HUICHENG V4.9.2 - Restauración de la transición de navegación.
+   Pantalla de carga: únicamente al abrir/recargar.
+   Navegación interna y Atrás/Adelante: acento de menú y contenido suave. */
+@media (min-width:821px) {
+  .nav { position:relative; }
+  .hc-nav-tracer {
+    position:absolute; bottom:18px; height:2px; z-index:3;
+    background:linear-gradient(90deg,#AE192F,#cd4660);
+    box-shadow:0 0 7px rgba(174,25,47,.35);
+    pointer-events:none; border-radius:1px;
+    transition:left 330ms cubic-bezier(.22,1,.36,1),width 330ms cubic-bezier(.22,1,.36,1);
+  }
+  html.hc-nav-leaving .nav>a:after { opacity:.15; }
+  html.hc-nav-leaving .nav>a.hc-nav-target { color:#AE192F; }
+}
+.hc-nav-accent {
+  position:fixed; top:79px; left:0; right:0; height:2px;
+  z-index:200; pointer-events:none; overflow:hidden;
+}
+.hc-nav-accent::before {
+  content:""; display:block; width:40vw; height:100%;
+  background:linear-gradient(90deg,transparent 0%,#AE192F 43%,#d75a70 58%,transparent 100%);
+  transform:translateX(-125%); opacity:0;
+}
+html.hc-nav-leaving .hc-nav-accent::before,
+html.hc-nav-arrival .hc-nav-accent::before {
+  animation:hc-nav-line-travel 480ms cubic-bezier(.28,.55,.26,1) both;
+}
+@keyframes hc-nav-line-travel {
+  0% {opacity:0;transform:translateX(-125%)}
+  20% {opacity:1} 80% {opacity:.85}
+  100% {opacity:0;transform:translateX(260%)}
+}
+/* Conservar la cabecera fija; solo animar el contenido de la página. */
+html.hc-nav-leaving main {
+  opacity:.15; filter:blur(2.2px);
+  transform:translate3d(0,-11px,0) scale(.995);
+  transition:opacity 325ms ease,filter 325ms ease,transform 325ms ease;
+  pointer-events:none;
+}
+html.hc-nav-arrival main { animation:hc-nav-content-arrive 570ms cubic-bezier(.18,1,.25,1) both; }
+@keyframes hc-nav-content-arrive {
+  0% {opacity:.18;filter:blur(2.7px);transform:translate3d(0,20px,0) scale(.995)}
+  60% {opacity:.93;filter:blur(.2px)}
+  100% {opacity:1;filter:none;transform:none}
+}
+@media (max-width:820px) {
+  .hc-nav-accent { top:79px; }
+  .hc-nav-tracer { display:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hc-nav-accent,.hc-nav-tracer{display:none!important}
+  html.hc-nav-leaving main, html.hc-nav-arrival main {
+    animation:none!important;transition:none!important;
+    opacity:1!important;filter:none!important;transform:none!important;
+  }
+}

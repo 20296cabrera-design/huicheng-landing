@@ -1,0 +1,152 @@
+/* HUICHENG V4.7 — profundidad editorial. Se usa únicamente en productos y
+   fotografías de marca; nunca se modifica el logotipo corporativo. */
+:root {
+  --hc3d-red: #AE192F;
+  --hc3d-graphite: #111417;
+}
+
+/* El sistema base funciona sin esta mejora. */
+.hc3d-enhanced .catalog-grid { perspective: 1500px; perspective-origin: 50% 42%; }
+.hc3d-enhanced .catalog-card {
+  --hc3d-rx: 0deg; --hc3d-ry: 0deg; --hc3d-hover: 0px;
+  --hc3d-ix: 0px; --hc3d-iy: 0px; --hc3d-gx: 50%; --hc3d-gy: 44%;
+  position: relative;
+  isolation: isolate;
+  transform-style: preserve-3d;
+  transform: perspective(1300px) rotateX(var(--hc3d-rx)) rotateY(var(--hc3d-ry)) translateY(var(--hc3d-hover));
+  transition: transform 340ms cubic-bezier(.18,.72,.18,1), box-shadow 340ms ease, border-color 340ms ease;
+  will-change: auto;
+}
+.hc3d-enhanced .catalog-card.is-hc3d-active {
+  z-index: 6;
+  --hc3d-hover: -6px;
+  border-color: rgba(174,25,47,.28);
+  box-shadow: 0 28px 65px rgba(14,18,20,.19), 0 3px 16px rgba(0,0,0,.05);
+  will-change: transform;
+}
+.hc3d-enhanced .catalog-card:hover { transform: perspective(1300px) rotateX(var(--hc3d-rx)) rotateY(var(--hc3d-ry)) translateY(var(--hc3d-hover)); }
+.hc3d-enhanced .catalog-card[hidden] { display: none !important; }
+.hc3d-enhanced .catalog-art {
+  isolation: isolate;
+  background-position: center;
+}
+.hc3d-enhanced .catalog-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: radial-gradient(380px circle at var(--hc3d-gx) var(--hc3d-gy), rgba(255,255,255,.17), transparent 61%);
+  opacity: 0;
+  transition: opacity 350ms ease;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+.hc3d-enhanced .catalog-card.is-hc3d-active .catalog-art::after { opacity: .9; }
+.hc3d-enhanced .catalog-art img {
+  position: relative;
+  z-index: 1;
+  transform: translate3d(var(--hc3d-ix), var(--hc3d-iy), 0) scale(1);
+  transition: transform 400ms cubic-bezier(.18,.75,.18,1);
+  backface-visibility: hidden;
+}
+.hc3d-enhanced .catalog-card.is-hc3d-active .catalog-art img,
+.hc3d-enhanced .catalog-card:hover .catalog-art img {
+  transform: translate3d(var(--hc3d-ix), var(--hc3d-iy), 0) scale(1.035);
+}
+.hc3d-enhanced .catalog-card .catalog-info { position: relative; z-index: 3; }
+.hc3d-enhanced .catalog-card .catalog-info a span { transition: transform 200ms ease, color 200ms ease; }
+.hc3d-enhanced .catalog-card.is-hc3d-active .catalog-info a span { transform: translate(2px,-2px); color: var(--hc3d-red); }
+
+/* Una entrada fluida al filtrar: conserva el layout y la condición hidden. */
+.hc3d-enhanced .catalog-card.hc3d-filter-in { animation: hc3d-in 400ms both; animation-delay: var(--hc3d-delay,0ms); }
+@keyframes hc3d-in { 0% {opacity:0;filter:blur(5px)} 100% {opacity:1;filter:blur(0)} }
+.hc3d-cue {
+  font-size: 10px;
+  font-weight: 800;
+  color: #737a7d;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-top: 15px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+.hc3d-cue::before {content:'';width:19px;height:1px;background:var(--hc3d-red)}
+
+/* Profundidad de las fotografías en Marcas. Las marcas/logos y textos NO giran. */
+.hc3d-enhanced .brand-tile {
+  --hc3d-photo-rx: 0deg; --hc3d-photo-ry: 0deg;
+  --hc3d-photo-x: 0px; --hc3d-photo-y: 0px;
+  --hc3d-gx: 50%; --hc3d-gy: 50%;
+  position:relative;
+  transition:box-shadow 300ms ease, border-color 300ms ease, transform 300ms ease;
+}
+.hc3d-enhanced .brand-tile.is-hc3d-active {
+  transform: translateY(-4px);
+  border-color:rgba(174,25,47,.3);
+  box-shadow:0 20px 42px rgba(0,0,0,.12);
+}
+.hc3d-enhanced .brand-tile-photo {
+  position:relative;
+  overflow:hidden;
+  perspective:950px;
+  isolation:isolate;
+}
+.hc3d-enhanced .brand-tile-photo::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(270px circle at var(--hc3d-gx) var(--hc3d-gy), rgba(255,255,255,.20), transparent 70%);
+  opacity:0;
+  transition:opacity .3s ease;
+}
+.hc3d-enhanced .brand-tile-photo.dark::after {
+  background:radial-gradient(300px circle at var(--hc3d-gx) var(--hc3d-gy),rgba(174,25,47,.15),transparent 75%);
+}
+.hc3d-enhanced .brand-tile.is-hc3d-active .brand-tile-photo::after { opacity: 1; }
+.hc3d-enhanced .brand-tile-photo img {
+  transform:perspective(900px) translate3d(var(--hc3d-photo-x),var(--hc3d-photo-y),0)
+     rotateX(var(--hc3d-photo-rx)) rotateY(var(--hc3d-photo-ry));
+  transition:transform 400ms cubic-bezier(.18,.74,.2,1);
+  backface-visibility:hidden;
+}
+
+/* La galería de marcas en Inicio también gana profundidad, sin duplicar el menú. */
+.hc3d-enhanced .showcase-view { --hc3d-show-x:0px; --hc3d-show-y:0px; --hc3d-gx:50%; --hc3d-gy:45%; isolation:isolate; }
+.hc3d-enhanced .showcase-view::after {
+  content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(400px circle at var(--hc3d-gx) var(--hc3d-gy),rgba(174,25,47,.12),transparent 74%);
+  opacity:0;transition:opacity .3s ease;
+}
+.hc3d-enhanced .showcase-view.is-hc3d-active::after { opacity:1; }
+.hc3d-enhanced .showcase-view img {
+  transform:translate3d(var(--hc3d-show-x),var(--hc3d-show-y),0);
+  transition:transform .5s cubic-bezier(.18,.7,.2,1),opacity .2s;
+}
+.hc3d-enhanced .showcase-view:hover img,
+.hc3d-enhanced .showcase-view.is-hc3d-active img {
+  transform:translate3d(var(--hc3d-show-x),var(--hc3d-show-y),0) scale(1.025);
+}
+.hc3d-enhanced .showcase-view.switch img { opacity:.12; transform:translateY(18px); }
+
+/* Teclado: la experiencia visual no impide navegar ni filtrar. */
+.hc3d-enhanced a.brand-tile:focus-visible,
+.hc3d-enhanced .catalog-card:focus-within {
+  outline:2px solid var(--hc3d-red);
+  outline-offset:4px;
+}
+@media (hover:none),(pointer:coarse),(max-width:860px) {
+  .hc3d-enhanced .catalog-card,.hc3d-enhanced .catalog-card:hover { transform:none !important; }
+  .hc3d-enhanced .brand-tile-photo img {transform:none !important;}
+  .hc3d-enhanced .showcase-view img {transform:none !important;}
+  .hc3d-cue {display:none}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hc3d-enhanced .catalog-card,.hc3d-enhanced .brand-tile,.hc3d-enhanced .brand-tile-photo img,
+  .hc3d-enhanced .showcase-view img,.hc3d-enhanced .catalog-art img {transform:none !important;transition:none !important;}
+  .hc3d-enhanced .catalog-card.hc3d-filter-in{animation:none!important}
+  .hc3d-enhanced .catalog-art::after,.hc3d-enhanced .brand-tile-photo::after,
+  .hc3d-enhanced .showcase-view::after {display:none !important}
+  .hc3d-cue {display:none}
+}

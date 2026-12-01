@@ -1,0 +1,96 @@
+
+/* ============================================================
+   HUICHENG V5.0 · Catálogo editorial · Corrección de recortes
+   Respetar paleta del manual. Evitar imágenes de relleno.
+   ============================================================ */
+.hc50-catalog {background:#f5f5f3; padding-top:0;}
+.hc50-catalog .hc50-intro{padding:0 0 30px;margin-bottom:26px;}
+.hc50-catalog .hc50-intro p{max-width:460px;}
+.hc50-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch;}
+.hc50-grid .catalog-card,
+.hc50-grid .catalog-card.is-featured{min-width:0;min-height:0;display:flex;flex-direction:column;grid-column:auto;grid-template-columns:none;position:relative;overflow:hidden;border:1px solid #dedfdd;box-shadow:none;background:#fff;}
+.hc50-grid .catalog-card.hc50-wide,
+.hc50-grid .catalog-card.hc50-wide.is-featured,
+.hc50-grid.single-result .catalog-card,
+.hc50-grid.single-result .catalog-card.is-featured{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:390px;}
+.hc50-grid .catalog-card[hidden]{display:none!important;}
+.hc50-grid .catalog-art,
+.hc50-grid .catalog-card.is-featured .catalog-art{width:100%;height:280px;min-height:0;min-width:0;padding:20px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;background:#eef0ee;}
+.hc50-grid .catalog-card.hc50-wide .catalog-art,
+.hc50-grid .catalog-card.hc50-wide.is-featured .catalog-art,
+.hc50-grid.single-result .catalog-art,
+.hc50-grid.single-result .catalog-card.is-featured .catalog-art{height:100%;min-height:390px;}
+.hc50-grid .catalog-art img,
+.hc50-grid .catalog-card.is-featured .catalog-art img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:none;}
+.hc50-grid .hc50-art-light{background:radial-gradient(ellipse at 50% 42%,#fff,#f1f2f0 75%);}
+.hc50-grid .hc50-art-light img{width:92%;height:92%;}
+.hc50-grid .hc50-art-accexuri{background:radial-gradient(ellipse at 50% 48%,#fbfcfa,#ebeeec 85%);}
+.hc50-grid .hc50-art-accexuri img{width:88%;height:90%;}
+.hc50-grid .hc50-art-xuri,
+.hc50-grid .catalog-card.is-featured .hc50-art-xuri{background:#111517;padding:0;}
+.hc50-grid .hc50-art-xuri img,
+.hc50-grid .catalog-card.is-featured .hc50-art-xuri img{width:100%;height:100%;object-fit:contain;object-position:50% 50%;
+  /* Imagen original de marca con recorte en la foto: suavizar su borde inferior sin ocultar las piezas */
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 46%,rgba(0,0,0,.55) 57%,transparent 69%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 46%,rgba(0,0,0,.55) 57%,transparent 69%);
+}
+.hc50-grid .hc50-art-xuri:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(17,21,23,.5),transparent 40%);}
+.hc50-grid .hc50-art-caption{position:absolute;top:25px;left:26px;color:#9fa7a9;letter-spacing:.14em;font:750 10px Manrope,sans-serif;z-index:1;}
+.hc50-grid .catalog-info,
+.hc50-grid .catalog-card.is-featured .catalog-info{flex:1;display:flex;flex-direction:column;justify-content:center;padding:26px 30px;min-height:0;}
+.hc50-grid .catalog-info .over{font-size:10px;line-height:1.5;color:#AE192F;letter-spacing:.11em;}
+.hc50-grid .catalog-info h3,
+.hc50-grid .catalog-card.is-featured .catalog-info h3{margin:12px 0 14px;font:850 clamp(27px,3vw,40px)/1.08 Manrope,sans-serif;letter-spacing:-.06em;color:#1a1d20;}
+.hc50-grid .catalog-info p{font-size:13px;line-height:1.7;min-height:0;max-width:570px;margin:0 0 19px;color:#60696d;}
+.hc50-family-head{font:800 10px Manrope,sans-serif;letter-spacing:.12em;color:#737d81;padding:5px 0 10px;}
+.hc50-family-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 9px;}
+.hc50-family-links a,
+.hc50-grid .catalog-info .hc50-family-links a{margin:0;padding:12px 12px 13px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:5px 4px;border:1px solid #e1e3e1;background:#f8f8f6;color:#202527;text-decoration:none;transition:background .25s,border-color .25s,transform .25s;letter-spacing:normal;}
+.hc50-family-links a strong{font-size:11px;line-height:1.35;letter-spacing:.07em;grid-column:1;color:#1a1f21;}
+.hc50-family-links a small{font-size:10px;line-height:1.45;font-weight:500;grid-column:1;color:#6a7477;}
+.hc50-family-links a>span{grid-column:2;grid-row:1 / 3;align-self:center;font-size:15px;}
+.hc50-family-links a:hover,.hc50-family-links a:focus-visible{background:#fff;border-color:#AE192F;transform:translateY(-2px);}
+.hc50-grid .catalog-info>a.hc50-cta{margin-top:auto;padding-top:15px;border-top:1px solid #dfe1df;display:flex;justify-content:space-between;align-items:center;gap:10px;letter-spacing:.07em;font-size:10px;min-height:44px;}
+.hc50-grid .catalog-card.hc50-wide .catalog-info>a.hc50-cta{margin-top:18px;}
+.hc50-grid .catalog-card.hc50-accexuri .catalog-art{order:2;}
+.hc50-grid .catalog-card.hc50-accexuri .catalog-info{order:1;}
+.hc50-grid .catalog-card.hc50-accexuri .catalog-info p{max-width:560px;}
+.hc50-catalog .hc50-disclaimer{font-size:12px;line-height:1.7;margin-top:26px;background:#fff;}
+/* Los elementos SVG PRO, XTREME y TIRES se mantienen fuera del catálogo visible: son categorías, no fotos. */
+@media (max-width:970px){
+ .hc50-grid .catalog-card.hc50-wide,
+ .hc50-grid .catalog-card.hc50-wide.is-featured,
+ .hc50-grid.single-result .catalog-card,
+ .hc50-grid.single-result .catalog-card.is-featured{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+ .hc50-grid .catalog-info,.hc50-grid .catalog-card.is-featured .catalog-info{padding:22px;}
+ .hc50-grid .hc50-family-links{grid-template-columns:1fr;}
+}
+@media (max-width:680px){
+ .hc50-grid{grid-template-columns:1fr;gap:14px;}
+ .hc50-grid .catalog-card.hc50-wide,
+ .hc50-grid .catalog-card.hc50-wide.is-featured,
+ .hc50-grid.single-result .catalog-card,
+ .hc50-grid.single-result .catalog-card.is-featured{grid-column:1;display:flex;flex-direction:column;min-height:0;}
+ .hc50-grid .catalog-art,.hc50-grid .catalog-card.is-featured .catalog-art,
+ .hc50-grid .catalog-card.hc50-wide .catalog-art,
+ .hc50-grid .catalog-card.hc50-wide.is-featured .catalog-art,
+ .hc50-grid.single-result .catalog-art{height:260px;min-height:260px;padding:12px;}
+ .hc50-grid .hc50-art-xuri,.hc50-grid .catalog-card.is-featured .hc50-art-xuri{padding:0;}
+ .hc50-grid .catalog-card.hc50-accexuri .catalog-art{order:0;}
+ .hc50-grid .catalog-card.hc50-accexuri .catalog-info{order:1;}
+ .hc50-grid .catalog-info,.hc50-grid .catalog-card.is-featured .catalog-info{padding:23px;}
+ .hc50-grid .catalog-info h3,.hc50-grid .catalog-card.is-featured .catalog-info h3{font-size:30px;}
+ .hc50-grid .hc50-family-links{grid-template-columns:repeat(2,minmax(0,1fr));}
+ .hc50-grid .hc50-art-caption{top:15px;left:17px;font-size:9px;}
+}
+@media (max-width:380px){.hc50-grid .hc50-family-links{grid-template-columns:1fr;}}
+@media (prefers-reduced-motion:reduce){.hc50-family-links a{transition:none!important;}}
+
+/* Tratar la imagen corporativa XURI como composición editorial también en Inicio y Marcas.
+   El archivo de origen ya viene recortado: desvanecemos el borde inferior para no mostrar un corte brusco. */
+.hero-main-img[src$="xuri-products.png"],
+.showcase-view img[src$="xuri-products.png"],
+.brand-tile-photo img[src$="xuri-products.png"]{
+ -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 46%,rgba(0,0,0,.65) 59%,transparent 74%);
+ mask-image:linear-gradient(to bottom,#000 0%,#000 46%,rgba(0,0,0,.65) 59%,transparent 74%);
+}

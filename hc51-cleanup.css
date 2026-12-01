@@ -1,0 +1,10 @@
+/* HUICHENG V5.1 — presentation adjustments */
+.showcase-view {background:#111517}
+.showcase-view img[data-brand="xuri"] {mix-blend-mode:normal;filter:brightness(1.10) contrast(1.08);object-fit:contain;object-position:center;width:94%;height:355px}
+.hero-main-img[src$="xuri-products.png"],
+.showcase-view img[src$="xuri-products.png"],
+.brand-tile-photo img[src$="xuri-products.png"] {mask-image:none!important;-webkit-mask-image:none!important}
+.showcase-info{background:linear-gradient(to bottom,transparent,#111517 28%);z-index:2}
+.hc50-grid .hc50-art-xuri img,.hc50-grid .catalog-card.is-featured .hc50-art-xuri img{mask-image:none!important;-webkit-mask-image:none!important;filter:brightness(1.12)!important}
+.hc50-grid .hc50-art-xuri:after{content:none!important}
+@media(max-width:680px){.showcase-view img[data-brand="xuri"]{width:96%;height:250px}}

@@ -1,50 +1,69 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090b0c"><meta name="description" content="HUICHENG · Contacto · Manufactura, marcas, abastecimiento y comercio internacional."><title>Contacto | HUICHENG — Global Partners</title><link rel="icon" type="image/png" href="assets/huicheng-02.png"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="pantalla-carga.css"><link rel="stylesheet" href="transicion-menu.css"><script>(function(){
-  'use strict';
-  var key = 'huicheng:skip-preloader-next';
-  var current = location.pathname + location.search;
-  var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]);
-  var type = nav ? nav.type : (performance.navigation && performance.navigation.type === 1 ? 'reload' : 'navigate');
-  var fromLink = false;
-  try {
-    var saved = JSON.parse(sessionStorage.getItem(key) || 'null');
-    sessionStorage.removeItem(key);
-    fromLink = !!(saved && saved.url === current && Date.now() - saved.time < 120000);
-  } catch (_) {}
-
-  // Respaldo en navegación local (file://), donde el almacenamiento puede variar.
-  var params = new URLSearchParams(location.search);
-  if (params.has('hc-internal')) {
-    fromLink = true;
-    params.delete('hc-internal');
-    try {
-      var clean = location.pathname + (params.toString() ? '?' + params : '') + location.hash;
-      history.replaceState(history.state, '', clean);
-    } catch (_) {}
-  }
-
-  // F5/Ctrl+R siempre muestra la animación, incluso después de cambiar de página.
-  if (type === 'reload' || (type !== 'back_forward' && !fromLink)) {
-    document.documentElement.classList.add('hc-preload');
-  } else if (fromLink && type !== 'reload') {
-    // Navegación interna: animar suavemente la entrada, sin pantalla de carga.
-    document.documentElement.classList.add('hc-nav-arrival');
-  }
-})();</script></head><body class="is-subpage"><div id="hc-preloader" class="hc-preloader" role="status" aria-live="polite" aria-label="Cargando HUICHENG">
-  <div class="hc-preloader__half hc-preloader__half--left" aria-hidden="true"></div>
-  <div class="hc-preloader__half hc-preloader__half--right" aria-hidden="true"></div>
-  <div class="hc-preloader__grid" aria-hidden="true"></div>
-  <div class="hc-preloader__scan" aria-hidden="true"></div>
-  <div class="hc-preloader__ghost" aria-hidden="true">HUICHENG</div>
-  <div class="hc-preloader__orbit hc-preloader__orbit--outer" aria-hidden="true"></div>
-  <div class="hc-preloader__orbit hc-preloader__orbit--inner" aria-hidden="true"></div>
-  <div class="hc-preloader__top"><span class="hc-preloader__indicator">HUICHENG / GLOBAL PARTNERS</span><span>EST. 2017 · GUANGZHOU</span></div>
-  <div class="hc-preloader__center">
-    <span class="hc-preloader__eyebrow">ORIGEN · VISIÓN · DESTINO</span>
-    <div class="hc-preloader__logo-frame"><img class="hc-preloader__logo" src="assets/huicheng-02.png" alt="HUICHENG" width="360" height="124"></div>
-    <span class="hc-preloader__tagline">CONECTANDO EL MUNDO</span>
-    <div class="hc-preloader__route" aria-hidden="true"><span class="hc-preloader__route-marker">GUANGZHOU</span><span class="hc-preloader__route-line"></span><span class="hc-preloader__route-marker">GLOBAL</span></div>
-    <div class="hc-preloader__track" aria-hidden="true"><span class="hc-preloader__fill"></span></div>
-    <div class="hc-preloader__progress"><span class="hc-preloader__phase">INICIANDO EXPERIENCIA</span><strong class="hc-preloader__number" aria-hidden="true"><span class="hc-preloader__number-value">00</span><small>%</small></strong></div>
-  </div>
-  <div class="hc-preloader__bottom"><span>MANUFACTURA <b>·</b> ABASTECIMIENTO <b>·</b> COMERCIO GLOBAL</span><span>CN — GLOBAL / 2026</span></div>
-</div><a class="skip-link" href="#contenido">Saltar al contenido</a><div class="site-shell"><header class="header"><div class="nav-wrap"><a aria-label="HUICHENG — Inicio" class="brand" href="index.html"><img alt="HUICHENG" src="assets/huicheng-02.png"/></a><nav aria-label="Navegación principal" class="nav" id="main-navigation"><a class="" href="index.html">Inicio</a><a class="" href="nosotros.html">Nosotros</a><a class="" href="servicios.html">Servicios</a><a class="" href="marcas.html">Marcas</a><a class="" href="global.html">Global</a><a aria-current="page" class="nav-active" href="contacto.html">Contacto</a></nav><a class="header-cta" href="contacto.html">Hablemos <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><button aria-controls="main-navigation" aria-label="Abrir menú" class="menu-toggle" type="button"><span></span><span></span></button></div><div aria-hidden="true" class="reading-progress"></div></header><main id="contenido"><section class="subhero" id="hablemos" aria-labelledby="sub-title"><div class="subhero-photo" style="background-image:url('assets/office-1.png')" aria-hidden="true" data-parallax="0.08"></div><div class="subhero-dark" aria-hidden="true"></div><div class="subhero-grid" aria-hidden="true"></div><div class="container subhero-inner"><div class="subhero-content"><div class="hero-eyebrow hero-enter"><span class="live-dot"></span>HUICHENG / GLOBAL PARTNERS / 06 / CONTACTO</div><h1 id="sub-title" class="hero-enter hero-enter--2">UNA CONVERSACIÓN<br><em>ABRE MERCADOS.</em></h1><p class="hero-enter hero-enter--3">Hablemos de marcas, abastecimiento, manufactura y oportunidades de distribución.</p><div class="subhero-crumb hero-enter hero-enter--4"><a href="index.html">INICIO</a><span>/</span><span>06 / CONTACTO</span></div></div><span class="subhero-num">HABLEMOS / 2026</span></div></section><section class="contact section" id="contacto"><div class="container"><div class="contact-panel reveal"><div class="contact-main"><div class="section-label"><span></span>Contacto</div><h2>El próximo mercado<br/>comienza con una<br/><span>conversación.</span></h2><p>¿Quieres conocer nuestras marcas o explorar una alianza de distribución? Nuestro equipo está listo para escucharte.</p><a class="button button--red" href="mailto:huicheng_group@outlook.com">Iniciar una conversación <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><div class="contact-details"><div class="contact-item"><span>01 / Correo</span><a href="mailto:huicheng_group@outlook.com">huicheng_group@outlook.com <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><div class="contact-item"><span>02 / Teléfono</span><a href="tel:+8618102513690">+86 181 0251 3690 <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div><div class="contact-item"><span>03 / Sede</span><address>101, C, N.º 3, Qianhai,<br/>Baiyun, Guangdong, China</address><a class="map-link" href="https://maps.google.com/?q=Qianhai+Baiyun+Guangdong+China" rel="noreferrer" target="_blank">Ver ubicación <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div></div></div></div></section><section class="contact-extra section"><div class="container"><div class="section-heading reveal"><div><div class="section-label"><span></span>INICIA UNA CONVERSACIÓN</div><h2>Un diálogo abre<br><em>nuevas oportunidades.</em></h2></div><p>Conecta con HUICHENG mediante sus canales de contacto. Esta web es informativa y no almacena datos de visitantes.</p></div><div class="contact-cards"><a href="mailto:huicheng_group@outlook.com" class="reveal"><span>01 / CORREO</span><strong>huicheng_group@outlook.com</strong><small>ESCRIBIR MENSAJE ↗</small></a><a href="tel:+8618102513690" class="reveal"><span>02 / TELÉFONO</span><strong>+86 181 0251 3690</strong><small>LLAMAR ↗</small></a></div></div></section></main><footer class="footer"><div class="container"><div class="footer-top"><a aria-label="HUICHENG — Volver al inicio" class="footer-brand" href="index.html"><img alt="HUICHENG" loading="lazy" src="assets/huicheng-02.png"/></a><p>Manufactura, abastecimiento y comercio internacional.</p><a class="back-top" href="index.html">Volver arriba <span>↑</span></a></div><div class="footer-links"><div><span>Navegación</span><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Servicios</a><a href="marcas.html">Marcas</a><a href="global.html">Global</a><a href="contacto.html">Contacto</a></div><div><span>Marcas</span><a href="marcas.html">XURI MOTOS</a><a href="marcas.html">ORIJINARU</a><a href="marcas.html">HORUX</a><a href="marcas.html">ACCEXURI</a></div><div><span>Contacto</span><a href="mailto:huicheng_group@outlook.com">Correo electrónico</a><a href="tel:+8618102513690">Llamar a HUICHENG</a><a href="https://huicheng-global.com" rel="noreferrer" target="_blank">Sitio oficial</a></div><div class="footer-statement"><span>总部 · 中国广州</span><strong>Guangzhou to the world.</strong></div></div><div class="footer-bottom"><span>© 2026 HUICHENG. Todos los derechos reservados.</span><span>Guangzhou · China</span></div></div></footer></div><script src="interacciones.js" defer></script><script src="pantalla-carga.js" defer></script><script src="transicion-menu.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#111417" name="theme-color"/><meta content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales." name="description"/><link href="assets/huicheng-02.png" rel="icon" type="image/png"/><title>Contacto | HUICHENG</title><script>(function(){
+  // Keep the loader on a new visit and F5, not on browser Back/Forward.
+  var entry=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+  var navType=entry&&entry.type;
+  if(!navType&&performance.navigation){navType=performance.navigation.type===2?'back_forward':performance.navigation.type===1?'reload':'navigate';}
+  var reload=navType==='reload',backForward=navType==='back_forward';
+  var priorState=history.state&&typeof history.state==='object'?history.state:{};
+  var alreadyVisited=priorState.__hcHistoryEntrySeen===true;
+  var internal=false;
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.get('hc-internal')==='1'&&!reload){
+      internal=true;
+      q.delete('hc-internal');
+      try{history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch(e){}
+    }
+  }catch(e){}
+  try{
+    var last=JSON.parse(sessionStorage.getItem('hc-v3-nav')||'null');
+    if(last&&last.to===location.pathname&&Date.now()-last.ts<12000&&!reload)internal=true;
+  }catch(e){}
+  var skipIntro=!reload&&(internal||backForward||alreadyVisited);
+  window.__hcInternalEntry=skipIntro;
+  if(skipIntro&&(internal||backForward||alreadyVisited))document.documentElement.classList.add('hc-nav-arrival');
+  if(!skipIntro)document.documentElement.classList.add('hc-intro');
+  try{
+    var state=history.state&&typeof history.state==='object'?history.state:{};
+    if(state.__hcHistoryEntrySeen!==true){
+      history.replaceState(Object.assign({},state,{__hcHistoryEntrySeen:true}),'',location.href);
+    }
+  }catch(e){}
+})();</script><link href="styles.css" rel="stylesheet"/><link rel="stylesheet" href="efectos-3d.css"><link rel="stylesheet" href="v48-experiencias.css"><link rel="stylesheet" href="hc49-mejoras.css"><link rel="stylesheet" href="hc-transiciones.css"><link rel="stylesheet" href="hc50-catalogo.css"><link rel="stylesheet" href="hc51-cleanup.css"/></head><body><a class="skip" href="#contenido">Saltar al contenido</a><div aria-label="Cargando HUICHENG" aria-live="off" class="loader loader-premium" role="status">
+<div aria-hidden="true" class="loader-globe"></div>
+<div aria-hidden="true" class="loader-waves"></div>
+<div aria-hidden="true" class="loader-orbit loader-orbit-a"></div>
+<div aria-hidden="true" class="loader-orbit loader-orbit-b"></div>
+<span aria-hidden="true" class="loader-signal loader-signal-1"></span>
+<span aria-hidden="true" class="loader-signal loader-signal-2"></span>
+<span aria-hidden="true" class="loader-signal loader-signal-3"></span>
+<div class="loader-premium-content">
+<div class="loader-eyebrow"><i aria-hidden="true"></i>GLOBAL PARTNERS / HUICHENG<i aria-hidden="true"></i></div>
+<img alt="HUICHENG — 辉程贸易" class="loader-brand" fetchpriority="high" height="171" src="assets/huicheng-logo-negativo-carga.png" width="520"/>
+<p class="loader-tagline">DE ORIGEN A MERCADO</p>
+<div class="loader-progress-row"><div aria-hidden="true" class="loader-track"><span class="loader-fill"></span></div><span aria-label="Progreso de la presentación" class="loader-percent">0%</span></div>
+<div aria-hidden="true" class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+</div><header class="site-header"><div class="wrap header-inner"><a aria-label="HUICHENG: inicio" class="logo" href="index.html"><img alt="HUICHENG" src="assets/huicheng-02.png"/></a><nav aria-label="Navegación principal" class="nav" id="nav-principal"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Soluciones</a><a href="marcas.html">Marcas</a><a href="productos.html">Productos</a><a href="global.html">Global</a><a aria-current="page" href="contacto.html">Contacto</a></nav><a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a><button aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-btn"><i></i><i></i><i></i></button></div><div aria-hidden="true" class="scroll-line"></div></header><main id="contenido"><section class="page-hero"><div class="wrap"><span class="eyebrow light">06 / HUICHENG GLOBAL PARTNERS</span><h1>CONVERSEMOS DE<br/><em>NUEVAS OPORTUNIDADES.</em></h1><p>Un punto de encuentro para fabricantes, distribuidores, importadores y aliados estratégicos.</p></div><span aria-hidden="true" class="side-number">06</span></section><section class="wrap contact-grid"><div class="reveal"><span class="eyebrow">CONTACTO CORPORATIVO</span><h2>CONSTRUYAMOS<br/>LA PRÓXIMA <span class="red">CONEXIÓN.</span></h2><p>HUICHENG articula marcas, productos y operación global. Para consultas, confirma con la empresa sus canales corporativos oficiales.</p><div class="contact-options"><div class="contact-option"><div><span>CONTACTO OFICIAL</span><small>Correo, teléfono y WhatsApp deben ser validados por la empresa antes de publicarse.</small></div><b>↗</b></div><a class="contact-option" href="productos.html"><div><span>EXPLORAR EL PORTAFOLIO</span><small>Conocer las familias de productos por marca.</small></div><b>↗</b></a></div></div><div class="contact-aside reveal"><span class="over">CONSULTA COMERCIAL</span><h3>¿SOBRE QUÉ PRODUCTOS QUIERES HABLAR?</h3><p id="contact-interest">Selecciona una familia en nuestro catálogo para preparar una consulta con mayor contexto.</p>
+<div aria-labelledby="hc45-inquiry-title" class="hc45-inquiry">
+<h4 id="hc45-inquiry-title">PREPARA TU CONSULTA</h4>
+<p class="hc45-inquiry-intro">Selecciona el motivo y la marca. Generaremos un mensaje que puedes copiar y enviar por un canal corporativo autorizado.</p>
+<form autocomplete="off" id="hc45-inquiry-form">
+<label for="hc45-inquiry-type">TIPO DE SOLICITUD</label>
+<select id="hc45-inquiry-type" name="tipo"><option value="consulta">Consulta comercial</option><option value="cotizacion">Solicitud de cotización</option><option value="alianza">Colaboración comercial</option></select>
+<label for="hc45-inquiry-brand">MARCA O PORTAFOLIO</label>
+<select id="hc45-inquiry-brand" name="marca"><option value="">Portafolio general HUICHENG</option><option value="xuri">XURI MOTOS</option><option value="orijinaru">ORIJINARU</option><option value="horux">HORUX</option><option value="accexuri">ACCEXURI</option></select>
+<label for="hc45-inquiry-line">FAMILIA O LÍNEA</label>
+<input id="hc45-inquiry-line" maxlength="90" name="linea" placeholder="Ej.: XURI MOTOS TIRES (opcional)" type="text"/>
+<label for="hc45-inquiry-detail">DETALLE DE LA CONSULTA</label>
+<textarea id="hc45-inquiry-detail" maxlength="600" name="detalle" placeholder="Explica brevemente qué necesitas (opcional)." rows="3"></textarea>
+<button class="hc45-build-btn" id="hc45-build-msg" type="button">GENERAR MENSAJE <span aria-hidden="true">↗</span></button>
+<label class="hc45-message-label" for="hc45-generated-msg">MENSAJE LISTO PARA COPIAR</label>
+<textarea aria-live="polite" id="hc45-generated-msg" readonly="" rows="6"></textarea>
+<button class="hc45-copy-btn" id="hc45-copy-msg" type="button">COPIAR MENSAJE <span aria-hidden="true">⧉</span></button>
+<p class="hc45-copy-status" id="hc45-copy-status" role="status"></p>
+</form>
+</div>
+<div class="notice hc45-contact-note">Prepara y copia tu mensaje para compartirlo con un contacto comercial de HUICHENG. Esta página no lo envía automáticamente.</div>
+</div></section></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><img alt="HUICHENG" class="footer-logo" src="assets/huicheng-02.png"/><p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p><span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span></div><div class="footer-nav"><strong>EXPLORA</strong><a href="nosotros.html">Nosotros</a><a href="servicios.html">Soluciones</a><a href="marcas.html">Marcas</a><a href="productos.html">Productos</a><a href="global.html">Presencia global</a></div><div class="footer-nav"><strong>CONOCE MÁS</strong><a href="contacto.html">Contacto</a><a href="index.html">Volver al inicio</a><a href="productos.html">Catálogo de productos</a></div></div><div class="footer-bottom"><span>© 2026 HUICHENG. Todos los derechos reservados.</span><span>Manufactura · Abastecimiento · Operaciones internacionales</span></div></div></footer><script defer="" src="app.js"></script><script src="efectos-3d.js" defer></script><script src="v48-experiencias.js" defer></script><script src="hc49-visor.js" defer></script><script src="hc49-cursor.js" defer></script></body></html>
