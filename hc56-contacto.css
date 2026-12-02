@@ -1,0 +1,52 @@
+/* HUICHENG V5.6 · Contacto corporativo · datos oficiales y envío vía cliente de correo */
+.hc56-contact-grid{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(35px,4.5vw,76px);align-items:start}
+.hc56-contact-details{min-width:0}
+.hc56-contact-grid h2{font-size:clamp(36px,4.25vw,60px);line-height:1.09}
+.hc56-contact-intro{max-width:570px}
+.hc56-contact-options{gap:13px;margin-top:35px}
+.hc56-contact-option{display:grid;grid-template-columns:52px minmax(0,1fr) 20px;gap:17px;align-items:center;border:1px solid #e0e3e4;background:#fff;padding:20px 19px;transition:border-color .25s,transform .25s,box-shadow .25s}
+.hc56-contact-option:hover,.hc56-contact-option:focus-visible{border-color:#ae192f;transform:translateY(-2px);box-shadow:0 16px 30px #0d111314}
+.hc56-contact-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:#f6eeee;color:#ae192f;font-size:28px;line-height:1}
+.hc56-contact-content{min-width:0}
+.hc56-contact-content>.hc56-channel-label{display:block;color:#ae192f;font:800 10px/1.2 Manrope,Arial,sans-serif;letter-spacing:.12em}
+.hc56-contact-content>strong{display:block;margin-top:7px;font:800 clamp(15px,1.5vw,20px)/1.32 Manrope,Arial,sans-serif;letter-spacing:-.035em;overflow-wrap:anywhere;color:#111719}
+.hc56-contact-content>small{display:block;margin-top:7px;color:#686e73;font-size:12px;font-weight:400;line-height:1.6}
+.hc56-contact-option>b{color:#ae192f;font-size:23px}
+.hc56-contact-grid .hc56-verified{font-size:12px;color:#6f777a;line-height:1.8;margin-top:22px}
+.hc56-verified a{color:#952037;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.hc56-contact-aside{background:#12191c;color:#fff;border:1px solid #273034;border-top:3px solid #ae192f;padding:clamp(23px,3vw,43px);box-shadow:0 22px 54px #0d11131e}
+.hc56-contact-aside .over{color:#ed8a9a}
+.hc56-contact-aside h3{font-size:clamp(27px,2.5vw,38px);margin:20px 0}
+.hc56-contact-aside>p,.hc56-contact-aside #contact-interest{color:#bdc7ca;line-height:1.85}
+.hc56-contact-aside .hc45-inquiry{box-shadow:none;border:1px solid #3c464b;border-left:3px solid #ae192f;background:#182125;margin-top:25px;padding:clamp(18px,2vw,25px)}
+.hc56-contact-aside .hc45-inquiry-intro{margin:6px 0 15px}
+.hc56-email-btn{grid-column:1/-1;display:inline-flex;gap:12px;align-items:center;justify-content:center;border:1px solid #c92c46;background:#b11d35;color:#fff;min-height:48px;margin-top:10px;padding:12px 18px;font:800 11px/1.3 Manrope,Arial,sans-serif;letter-spacing:.06em;transition:background .2s,transform .2s}
+.hc56-email-btn:hover{background:#d0304c;transform:translateY(-1px)}
+.hc56-email-btn:focus-visible{outline:3px solid #f8bdc6;outline-offset:3px}
+.hc56-contact-aside .hc45-contact-note{font-size:12px;color:#bfc9ca;border-color:#394347;margin-top:22px;line-height:1.8}
+.hc56-contact-aside .hc45-copy-status{font-weight:600;line-height:1.6}
+.hc56-contact-promise{background:#f2f3f1;padding:34px 0;border-top:1px solid #e1e3e1}
+.hc56-promise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hc56-promise-grid>div{padding:12px 30px;border-left:2px solid #ae192f}
+.hc56-promise-grid span{display:block;color:#ae192f;font:800 10px/1.2 Manrope,Arial,sans-serif;letter-spacing:.13em}
+.hc56-promise-grid strong{display:block;margin-top:9px;color:#1b2021;font:800 clamp(14px,1.5vw,19px)/1.3 Manrope,Arial,sans-serif}
+@media(max-width:1050px){.hc56-contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.hc56-contact-option{grid-template-columns:41px minmax(0,1fr) 14px;padding:16px 12px;gap:11px}.hc56-contact-icon{width:41px;height:41px;font-size:23px}}
+@media(max-width:780px){.hc56-contact-grid{display:flex;flex-direction:column;gap:32px;padding:65px 0}.hc56-contact-grid>div{width:100%}.hc56-contact-aside{margin-top:0}.hc56-promise-grid{grid-template-columns:1fr;gap:20px}.hc56-contact-promise{padding:30px 0}.hc56-promise-grid>div{padding:5px 18px}}
+@media(max-width:480px){.hc56-contact-grid{padding:48px 0}.hc56-contact-option{grid-template-columns:38px minmax(0,1fr) 12px;padding:16px 12px}.hc56-contact-icon{height:38px;width:38px;font-size:21px}.hc56-contact-content>strong{font-size:15px}.hc56-contact-aside{padding:17px}.hc56-contact-aside .hc45-inquiry{padding:15px}}
+@media(prefers-reduced-motion:reduce){.hc56-contact-option,.hc56-email-btn{transition:none}}
+
+/* V5.7 · Contacto por mensaje, sin acceso a llamadas ni WhatsApp sin verificar */
+.hc57-message-card{border-color:#d6b8c0;background:linear-gradient(115deg,#fff,#fdf4f5)}
+.hc57-message-card .hc56-contact-icon{background:#ae192f;color:#fff}
+.hc57-phone-reference{margin:15px 0 0;font-size:12px;line-height:1.6;color:#5c676b}
+.hc57-phone-reference strong{color:#141a1d}
+#hc45-inquiry-form{scroll-margin-top:130px}
+.hc57-person-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:6px}
+.hc57-person-field{display:flex;flex-direction:column;min-width:0}
+.hc57-person-field label{display:block;margin:10px 0 9px;color:#e6ecee}
+.hc57-person-field input{width:100%}
+.hc57-gmail-btn{grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid #899195;background:transparent;color:#fff;min-height:46px;padding:12px 18px;font:800 11px/1.3 Manrope,Arial,sans-serif;letter-spacing:.06em;cursor:pointer;transition:background .2s,border-color .2s}
+.hc57-gmail-btn:hover{background:#263337;border-color:#d0d8da}
+.hc57-gmail-btn:focus-visible{outline:3px solid #f8bdc6;outline-offset:3px}
+@media(max-width:650px){.hc57-person-grid{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){.hc57-gmail-btn{transition:none}}

@@ -63,31 +63,72 @@ function selectOpStage(i,focus=false){const stage=opStages[i];if(!stage||!opPane
 }
 opButtons.forEach((btn,i)=>{btn.addEventListener('click',()=>selectOpStage(i));btn.addEventListener('keydown',event=>{let next=null;if(event.key==='ArrowRight'||event.key==='ArrowDown')next=(i+1)%opButtons.length;if(event.key==='ArrowLeft'||event.key==='ArrowUp')next=(i+opButtons.length-1)%opButtons.length;if(event.key==='Home')next=0;if(event.key==='End')next=opButtons.length-1;if(next!==null){event.preventDefault();selectOpStage(next,true)}})});
 
-// Consulta comercial local. No recoge ni transmite datos y no simula un envío.
+// V5.7 · Mensajes de contacto: borrador en Gmail (web) o cliente de correo.
+// No hay un servidor de envíos: nunca mostrar mensajes de "enviado" desde la web.
 const inquiryForm=document.getElementById('hc45-inquiry-form');
 if(inquiryForm){
- const query=new URLSearchParams(location.search),brandSelect=document.getElementById('hc45-inquiry-brand'),typeSelect=document.getElementById('hc45-inquiry-type'),lineInput=document.getElementById('hc45-inquiry-line'),detailInput=document.getElementById('hc45-inquiry-detail'),output=document.getElementById('hc45-generated-msg'),status=document.getElementById('hc45-copy-status');
+ const query=new URLSearchParams(location.search);
+ const brandSelect=document.getElementById('hc45-inquiry-brand');
+ const typeSelect=document.getElementById('hc45-inquiry-type');
+ const lineInput=document.getElementById('hc45-inquiry-line');
+ const detailInput=document.getElementById('hc45-inquiry-detail');
+ const nameInput=document.getElementById('hc57-inquiry-name');
+ const emailInput=document.getElementById('hc57-inquiry-email');
+ const output=document.getElementById('hc45-generated-msg');
+ const status=document.getElementById('hc45-copy-status');
+ const officialEmail='huicheng_group@outlook.com';
  const brandNames={xuri:'XURI MOTOS',orijinaru:'ORIJINARU',horux:'HORUX',accexuri:'ACCEXURI'};
  const validBrand=query.get('interes');if(brandNames[validBrand])brandSelect.value=validBrand;
  const validType=query.get('tipo');if(['consulta','cotizacion','alianza'].includes(validType))typeSelect.value=validType;
  const line=query.get('linea');if(line)lineInput.value=line.slice(0,90);
- const stage=query.get('etapa');const validStages={origen:'Fabricación y abastecimiento',control:'Control y auditoría',logistica:'Logística internacional',mercados:'Conexión comercial'};
+ const stage=query.get('etapa');
+ const validStages={origen:'Fabricación y abastecimiento',control:'Control y auditoría',logistica:'Logística internacional',mercados:'Conexión comercial'};
  if(validStages[stage]&&!lineInput.value)lineInput.value=validStages[stage];
- const interestText=document.getElementById('contact-interest');if(interestText&&lineInput.value)interestText.textContent='Tu consulta se enfocará en: '+lineInput.value+'. Prepara el mensaje y utiliza un canal oficial de la empresa.';
- function generate(){const typeNames={consulta:'consulta comercial',cotizacion:'solicitud de cotización',alianza:'propuesta de colaboración comercial'};
-  const lines=['Buenos días, equipo HUICHENG:','','Me gustaría realizar una '+typeNames[typeSelect.value]+'.','Área de interés: '+(brandNames[brandSelect.value]||'Portafolio corporativo HUICHENG')+'.'];
+ const interestText=document.getElementById('contact-interest');
+ if(interestText&&lineInput.value)interestText.textContent='Tu consulta se enfocará en: '+lineInput.value+'. Prepara el mensaje y utiliza un canal oficial de HUICHENG.';
+ function generate(){
+  const typeNames={consulta:'consulta comercial',cotizacion:'solicitud de cotización',alianza:'propuesta de colaboración comercial'};
+  const lines=['Buenos días, equipo HUICHENG:','','Me gustaría realizar una '+typeNames[typeSelect.value]+'.'];
+  if(nameInput?.value.trim())lines.push('Mi nombre: '+nameInput.value.trim());
+  if(emailInput?.value.trim())lines.push('Mi correo de contacto: '+emailInput.value.trim());
+  lines.push('Área de interés: '+(brandNames[brandSelect.value]||'Portafolio corporativo HUICHENG')+'.');
   if(lineInput.value.trim())lines.push('Familia o línea: '+lineInput.value.trim()+'.');
   if(detailInput.value.trim())lines.push('Detalle: '+detailInput.value.trim());
   lines.push('','Agradecería información sobre los siguientes pasos y los canales oficiales para continuar la conversación.','Muchas gracias.');
-  output.value=lines.join('\n');if(status)status.textContent='Mensaje preparado. Puedes copiarlo; aún no se ha enviado.';
+  output.value=lines.join('\n');
+  if(status)status.textContent='Borrador preparado. Revísalo: todavía no se ha enviado.';
   return output.value;
  }
+ const subjectNames={consulta:'Consulta comercial',cotizacion:'Solicitud de cotización',alianza:'Propuesta de colaboración'};
+ function prepare(){
+  if(emailInput?.value&&!emailInput.checkValidity()){emailInput.reportValidity();return null;}
+  return {subject:(subjectNames[typeSelect.value]||'Consulta comercial')+' · HUICHENG',body:generate()};
+ }
+ function openMail(){
+  const data=prepare();if(!data)return;
+  const href='mailto:'+officialEmail+'?subject='+encodeURIComponent(data.subject)+'&body='+encodeURIComponent(data.body);
+  if(status)status.textContent='Abriendo tu aplicación de correo. Confirma el envío desde allí.';
+  window.location.href=href;
+ }
  document.getElementById('hc45-build-msg')?.addEventListener('click',generate);
+ document.getElementById('hc56-send-email')?.addEventListener('click',openMail);
+ inquiryForm.addEventListener('submit',e=>{e.preventDefault();openMail();});
+ document.getElementById('hc57-open-gmail')?.addEventListener('click',()=>{
+  const data=prepare();if(!data)return;
+  const href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(officialEmail)+'&su='+encodeURIComponent(data.subject)+'&body='+encodeURIComponent(data.body);
+  if(status)status.textContent='Gmail abrirá un borrador en una pestaña nueva. Inicia sesión si lo solicita y confirma el envío desde allí.';
+  const tab=window.open(href,'_blank','noopener,noreferrer');
+  if(!tab&&status)status.textContent='Si el navegador bloquea la ventana, permite las ventanas emergentes para este sitio o utiliza «Abrir mensaje en mi correo».';
+ });
  document.getElementById('hc45-copy-msg')?.addEventListener('click',async()=>{
-   const txt=output.value||generate();let copied=false;
-   try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(txt);copied=true;}}catch(e){}
-   if(!copied){output.focus();output.select();try{copied=document.execCommand('copy')}catch(e){copied=false}}
-   if(status)status.textContent=copied?'Mensaje copiado. Pégalo en un canal oficial de HUICHENG.':'Selecciona el texto del recuadro y presiona Ctrl + C.';
+  const txt=output.value||generate();let copied=false;
+  try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(txt);copied=true;}}catch(e){}
+  if(!copied){output.focus();output.select();try{copied=document.execCommand('copy')}catch(e){copied=false}}
+  if(status)status.textContent=copied?'Mensaje copiado. Pégalo en tu correo para enviarlo a HUICHENG.':'Selecciona el texto del recuadro y presiona Ctrl + C.';
+ });
+ const contactAnchor=document.querySelector('.hc57-message-card');
+ contactAnchor?.addEventListener('click',()=>{
+  setTimeout(()=>{nameInput?.focus({preventScroll:true});},350);
  });
  generate();
 }

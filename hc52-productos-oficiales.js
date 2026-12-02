@@ -29,19 +29,9 @@
     const showError=()=>{card.classList.add('hc52-unavailable');card.setAttribute('aria-disabled','true')};
     img.addEventListener('error',showError,{once:true});
     if(img.complete&&img.naturalWidth===0)showError();
-    if(precision&&!reduced){
-      card.addEventListener('pointermove',e=>{
-       if(e.pointerType!=='mouse')return;
-       const r=card.getBoundingClientRect();
-       const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-       card.style.setProperty('--thumb-ry',(x*8).toFixed(2)+'deg');
-       card.style.setProperty('--thumb-rx',(-y*7).toFixed(2)+'deg');
-      },{passive:true});
-      card.addEventListener('pointerleave',()=>{
-       card.style.setProperty('--thumb-rx','0deg');
-       card.style.setProperty('--thumb-ry','0deg');
-      });
-    }
+    /* V5.8: sin inclinación 3D en productos destacados. */
+    card.style.setProperty('--thumb-rx','0deg');
+    card.style.setProperty('--thumb-ry','0deg');
     card.addEventListener('click',()=>{
       const product=card.closest('[data-hc52-product]');
       if(!product||!img.naturalWidth)return;
@@ -49,7 +39,7 @@
       label.textContent=product.dataset.hc52Name||'Producto';
       image.classList.remove('hc52-failed');image.hidden=false;error.hidden=true;
       image.alt=img.alt||label.textContent;
-      image.src=img.dataset.viewerSrc||img.currentSrc||img.src;
+      image.src=img.currentSrc||img.src;
       const link=product.querySelector('.hc52-card-copy a');
       if(link)consult.href=link.getAttribute('href');
       reset();

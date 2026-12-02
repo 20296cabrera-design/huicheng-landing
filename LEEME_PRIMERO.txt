@@ -8,3 +8,32 @@ Arrastra para inclinar, gira la rueda del mouse para acercar y haz doble clic pa
 Se conservaron las ocho páginas, el diseño general, los filtros, el menú, el cursor animado y la pantalla de carga.
 Algunas fotografías de productos dependen de la web de HUICHENG; necesitarás Internet para verlas.
 Nota: el giro es un efecto de inclinación sobre fotos 2D; no es una rotación 360 real.
+
+
+ACTUALIZACIÓN V5.6 — CONTACTO OFICIAL
+La página contacto.html muestra los canales de Huicheng publicados en https://huicheng-global.com/contact/ :
+Correo: huicheng_group@outlook.com
+Teléfono: 18102513690 (China +86)
+Dirección: 101, C, N.º 3, Qianhai, Baiyun, Guangdong, China.
+
+El asistente comercial prepara una consulta y permite abrir la aplicación de correo con destinatario y texto. NO envía el mensaje automáticamente. Si no tienes un programa de correo configurado, usa «Copiar mensaje» y pega el texto en tu webmail. No se incluye un enlace de WhatsApp porque la página oficial consultada no confirma ese canal.
+
+Se añadió hc56-contacto.css y se actualizó contacto.html y app.js. Las otras páginas, las fotografías de productos y los efectos 3D no se alteraron.
+
+ACTUALIZACIÓN V5.7 — CONTACTO POR MENSAJES
+En contacto.html se sustituyó el acceso directo para LLAMAR por "Escribir un mensaje".
+Se mejoró el asistente de consultas: incluye nombre y correo de contacto opcionales, genera
+un borrador, lo abre en el correo del visitante o en Gmail web, y permite copiarlo.
+Ningún mensaje se envía desde la web por sí solo: el visitante debe confirmar el envío
+desde Gmail o su aplicación de correo.
+El teléfono oficial se conserva únicamente como referencia, sin botón de llamada.
+No se añade WhatsApp ni SMS porque la web oficial no confirma que su número admita dichos canales.
+Se modificaron exclusivamente contacto.html, app.js y hc56-contacto.css para la V5.7.
+
+
+ACTUALIZACIÓN V5.9 — VISOR SIN RECORTES
+En productos.html, las fotografías del visor modal quedan contenidas y centradas,
+incluidas las verticales como bobinas de bujía. Se mantiene el zoom y arrastre.
+En las tarjetas de productos destacados siguen desactivados los efectos 3D.
+Se conserva la página Contacto de V5.7 con el envío preparado por correo.
+Archivo actualizado para reemplazo puntual: hc55-visor-cristal.css.
