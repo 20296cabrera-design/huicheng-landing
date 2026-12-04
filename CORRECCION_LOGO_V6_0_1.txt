@@ -1,0 +1,7 @@
+HUICHENG V6.0.1 — Corrección del logo del pie de página
+
+Problema: en V6.0, el logo tenía el ancho de 175px definido en CSS y una altura HTML de 379px, deformando la imagen.
+Solución: se añadió una regla solo para el logo del footer en hc60-polish.css para preservar su proporción original.
+
+No se modificaron otros archivos ni contenido del sitio con respecto a V6.0.
+Para actualizar solamente esta corrección, reemplaza hc60-polish.css en el proyecto V6.0.

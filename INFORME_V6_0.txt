@@ -1,0 +1,33 @@
+HUICHENG GLOBAL — INFORME DE REVISIÓN V6.0
+==========================================
+BASE: V5.12. No se alteraron los textos de los tres hitos de la línea de tiempo.
+
+CAMBIOS:
+1. CSS base agrupado: de 7 hojas comunes a una sola (hc60-base.css).
+   Las CSS específicas siguen separadas y se preservaron las fuentes antiguas en respaldo_css_v5/.
+2. Optimización de tres imágenes corporativas locales, manteniendo composición original:
+   1,386,365 bytes PNG -> 269,920 bytes WebP (80.5% menos datos).
+3. Imágenes locales con dimensiones intrínsecas; carga diferida para las no prioritarias.
+4. Presentación inicial reducida de ~1.76 s a ~1.09 s (animación, no transferencia real).
+5. Menú móvil cierra con Escape, clic exterior o selección de enlace.
+6. Más foco visible para navegación por teclado.
+7. Fotos de productos destacados sin giro 3D.
+
+PRUEBAS REALIZADAS:
+- 8 páginas en escritorio (1440 px) y móvil (390 px): ninguna excepción JavaScript observada.
+- Anchos 320, 360, 390, 768, 1024 y 1440 px: sin desbordamiento horizontal observado.
+- Tres hitos de la línea de tiempo: selección interactiva correcta.
+- 8 productos destacados: tarjetas con transform=none.
+- Visor probado con imagen vertical sintética 500×1200: contener sin recorte inicial, zoom y cierre.
+- Contacto: genera borrador incluyendo nombre y detalle; no envía automáticamente.
+- Sintaxis de todos los archivos JavaScript correcta (node --check).
+- Rutas locales de CSS, JavaScript e imágenes presentes en las ocho páginas.
+- Archivo ZIP: integridad verificada.
+
+LÍMITES DE LA VERIFICACIÓN:
+- Las pruebas visuales se realizaron cargando HTML, CSS, JS e imágenes locales en memoria,
+  porque el navegador automatizado bloquea la apertura de rutas locales.
+- NO se comprobó la descarga de las 8 fotos externas de productos, ni Google Fonts en producción.
+- NO se midieron Core Web Vitals en un servidor público ni se publicó en GitHub.
+- El formulario de contacto solo prepara el correo, requiere confirmación del usuario.
+- Los originales PNG se encuentran en respaldo_imagenes_v5/ y el CSS anterior en respaldo_css_v5/.

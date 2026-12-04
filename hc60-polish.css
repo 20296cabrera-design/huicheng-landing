@@ -1,0 +1,27 @@
+/* HUICHENG V6.0 — revisión discreta de usabilidad y accesibilidad.
+   El catálogo y las animaciones corporativas existentes se conservan. */
+:where(a,button,input,textarea,select,[tabindex]):focus-visible {
+  outline: 2px solid #c62e4a;
+  outline-offset: 3px;
+}
+:where(button,a){ -webkit-tap-highlight-color: rgba(174,25,47,.12); }
+/* Evita textos que salen del ancho en pantallas pequeñas sin alterar el diseño. */
+:where(.footer,.closing,.contact-grid,.hc52-card-copy) { overflow-wrap: break-word; }
+/* Los controles destacados siguen siendo fotos planas sin giro 3D. */
+#productos-destacados .hc52-media img,
+#productos-destacados .hc52-product:hover .hc52-media img { transform: none !important; }
+/* Una imagen que falla no debe mostrar un icono de imagen rota sobre el aviso. */
+#productos-destacados .hc52-media.hc52-unavailable img { display:none !important; }
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .nav-cta,.btn,.text-arrow,.hc52-product{transition:none !important;}
+}
+
+
+/* HUICHENG V6.0.1 — Corrección puntual del logotipo en el pie de página.
+   Evita que los atributos HTML width/height deformen su relación de aspecto. */
+.footer .footer-logo {
+  height: auto !important;
+  aspect-ratio: 1101 / 379;
+  object-fit: contain;
+}

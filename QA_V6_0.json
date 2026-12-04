@@ -1,0 +1,202 @@
+[
+  {
+    "width": 1440,
+    "file": "index.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    }
+  },
+  {
+    "width": 1440,
+    "file": "nosotros.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    },
+    "timeline": "3 hitos interactivos correctos"
+  },
+  {
+    "width": 1440,
+    "file": "productos.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    },
+    "featured_cards": 8,
+    "2d_thumb_transform": "none"
+  },
+  {
+    "width": 1440,
+    "file": "contacto.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    },
+    "gmail_button": 1
+  },
+  {
+    "width": 1440,
+    "file": "marcas.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    }
+  },
+  {
+    "width": 1440,
+    "file": "global.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    }
+  },
+  {
+    "width": 1440,
+    "file": "servicios.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    }
+  },
+  {
+    "width": 1440,
+    "file": "actualidad.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 1440,
+      "client": 1440,
+      "body": 1440
+    }
+  },
+  {
+    "width": 390,
+    "file": "index.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "nosotros.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "timeline": "3 hitos interactivos correctos",
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "productos.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "featured_cards": 8,
+    "2d_thumb_transform": "none",
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "contacto.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "gmail_button": 1,
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "marcas.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "global.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "servicios.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  },
+  {
+    "width": 390,
+    "file": "actualidad.html",
+    "errors": [],
+    "overflow": false,
+    "dimensions": {
+      "scroll": 390,
+      "client": 390,
+      "body": 390
+    },
+    "mobile_nav_open": "true",
+    "mobile_nav_after_escape": "false"
+  }
+]

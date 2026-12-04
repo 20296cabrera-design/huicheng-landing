@@ -1,0 +1,14 @@
+HUICHENG V5.12 — LÍNEA DE TIEMPO MEJORADA
+
+CAMBIOS LIMITADOS A NOSOTROS:
+- Se conservaron 2017, 2026 y FUTURO y los textos originales.
+- Marcador y progreso rojo de la etapa seleccionada.
+- Redes geométricas abstractas discretas en el panel oscuro (NO representan un mapa ni datos geográficos).
+- Transiciones suaves con respeto a la preferencia de movimiento reducido.
+
+Solo fueron modificados nosotros.html y añadido hc512-timeline.css.
+Todos los archivos restantes son idénticos a V5.11.
+
+Abre index.html para ver el sitio completo y entra a Nosotros para explorar la trayectoria.
+
+No se modificaron productos destacados, contacto, el catálogo ni el visor de productos.

@@ -1,0 +1,1 @@
+Mejoras enfocadas en CSS de base, rendimiento de imágenes locales, velocidad de entrada y menú móvil. El contenido editorial, hitos de trayectoria, catálogo y datos de contacto permanecen.

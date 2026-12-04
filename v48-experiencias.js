@@ -63,7 +63,7 @@
     const image=stage.querySelector('[data-hc48-viewer-image]'),dialog=document.getElementById('hc48-viewer-dialog'),modal=dialog?.querySelector('[data-hc48-modal-image]');
     const zoom=document.getElementById('hc48-viewer-zoom'),zoomValue=document.getElementById('hc48-zoom-value');
     const views=[
-      {src:'assets/xuri-products.png',alt:'Presentación del portafolio de componentes XURI MOTOS'},
+      {src:'assets/xuri-products.webp',alt:'Presentación del portafolio de componentes XURI MOTOS'},
       {src:'assets/xuri-detalle-2.webp',alt:'Detalle gráfico de repuestos XURI MOTOS'},
       {src:'assets/xuri-detalle-3.webp',alt:'Imagen de componentes mecánicos de XURI MOTOS'}
     ];

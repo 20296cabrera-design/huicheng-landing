@@ -1,0 +1,241 @@
+/* HUICHENG V5.11 - Evolución visual ligera de la línea de tiempo.
+   Exclusivo de la página Nosotros (#historia-interactiva).
+   Conserva los tres hitos, texto y funcionamiento originales. */
+
+#historia-interactiva.hc48-history {
+  position: relative;
+  background: linear-gradient(145deg, #f6f7f5 0%, #f0f2ef 65%, #f7f7f5 100%);
+}
+#historia-interactiva .hc48-section-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+#historia-interactiva .hc48-section-intro .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background: #ae192f;
+}
+#historia-interactiva .hc48-history-grid {
+  align-items: stretch;
+  gap: clamp(27px, 4vw, 60px);
+}
+
+/* Hitos: tarjetas limpias y una guía roja más visible */
+#historia-interactiva .hc48-history-nav {
+  gap: 12px;
+  padding: 3px 0;
+}
+#historia-interactiva .hc48-history-rail {
+  left: 18px;
+  top: 47px;
+  bottom: 47px;
+  width: 3px;
+  border-radius: 4px;
+  background: #daddda;
+}
+#historia-interactiva .hc48-history-meter {
+  background: linear-gradient(180deg, #c32340, #931528);
+  border-radius: inherit;
+  box-shadow: 0 0 10px #ae192f33;
+  transition: height .35s ease;
+}
+#historia-interactiva .hc48-history-nav button {
+  min-height: 112px;
+  border: 1px solid #e2e5e2;
+  border-radius: 11px;
+  padding: 18px 42px 17px 53px;
+  background: #ffffffc9;
+  box-shadow: 0 7px 20px #1d242509;
+  transition: transform .23s ease, background .23s ease, border-color .23s ease, box-shadow .23s ease;
+}
+#historia-interactiva .hc48-history-nav button::before {
+  left: 9px;
+  top: 38px;
+  width: 18px;
+  height: 18px;
+  box-sizing: border-box;
+  border: 3px solid #abb1ad;
+  background: #fff;
+  box-shadow: 0 0 0 5px #f0f2ef;
+}
+#historia-interactiva .hc48-history-nav button::after {
+  content: "↗";
+  position: absolute;
+  right: 19px;
+  top: 50%;
+  font-size: 19px;
+  font-weight: 600;
+  color: #adb5b2;
+  transform: translateY(-50%);
+  transition: transform .23s ease, color .23s ease;
+}
+#historia-interactiva .hc48-history-nav button:hover,
+#historia-interactiva .hc48-history-nav button[aria-selected="true"] {
+  border-color: #d9b5bd;
+  background: #fff;
+  box-shadow: 0 14px 32px #15202313;
+  transform: translateX(4px);
+}
+#historia-interactiva .hc48-history-nav button[aria-selected="true"] {
+  box-shadow: inset 4px 0 #ae192f, 0 14px 34px #15202314;
+}
+#historia-interactiva .hc48-history-nav button[aria-selected="true"]::before {
+  background: #ae192f;
+  border-color: #ae192f;
+  box-shadow: 0 0 0 5px #fae7eb, 0 0 0 9px #ae192f15;
+}
+#historia-interactiva .hc48-history-nav button[aria-selected="true"]::after,
+#historia-interactiva .hc48-history-nav button:hover::after {
+  color: #ae192f;
+  transform: translate(2px, -50%);
+}
+#historia-interactiva .hc48-history-nav strong {
+  font-size: clamp(28px, 2.65vw, 38px);
+  letter-spacing: -.055em;
+}
+#historia-interactiva .hc48-history-nav small {
+  font-size: 12px;
+  color: #677073;
+}
+
+/* Panel con iluminación discreta de estudio: no altera la información. */
+#historia-interactiva .hc48-history-scene {
+  position: relative;
+  isolation: isolate;
+  min-height: 450px;
+  border-radius: 15px;
+  border: 1px solid #283237;
+  background: #12181b;
+  box-shadow: 0 24px 52px #11191c24;
+}
+#historia-interactiva .hc48-history-scene::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #b61936 0%, #e04b64 45%, #e04b6400 100%);
+  z-index: 4;
+  pointer-events: none;
+}
+#historia-interactiva .hc48-history-topline {
+  padding: 18px 23px;
+  border-bottom-color: #394248;
+  background: #101518;
+  font-size: 10px;
+}
+#historia-interactiva .hc48-history-topline span {
+  color: #f1b5c2;
+}
+#historia-interactiva .hc48-history-art {
+  background: radial-gradient(ellipse at 55% 46%, #354249 0%, #242e33 42%, #131a1e 83%);
+  border-right: 1px solid #ffffff0b;
+}
+#historia-interactiva .hc48-history-art::before,
+#historia-interactiva .hc48-history-art::after {
+  content: "";
+  position: absolute;
+  width: min(76%, 275px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #ffffff20;
+  box-shadow: 0 0 0 24px #ffffff05, 0 0 0 50px #ffffff04;
+  transform: rotate(-16deg);
+  pointer-events: none;
+}
+#historia-interactiva .hc48-history-art::after {
+  width: min(50%, 178px);
+  border: 1px dashed #e584954d;
+  box-shadow: none;
+}
+#historia-interactiva .hc48-art-halo {
+  width: min(75%, 228px);
+  height: auto;
+  aspect-ratio: 1;
+  opacity: .58;
+}
+#historia-interactiva .hc48-art-symbol {
+  color: #d12c49;
+  opacity: .24;
+  transform: translate(31px, -16px);
+}
+#historia-interactiva .hc48-art-year {
+  max-width: 96%;
+  font-size: clamp(39px, 4.4vw, 73px);
+  text-align: center;
+  letter-spacing: -.07em;
+  text-shadow: 0 8px 26px #0009;
+}
+#historia-interactiva .hc48-history-copy {
+  background: radial-gradient(ellipse at 100% 100%, #ae192f0c, transparent 55%);
+}
+#historia-interactiva .hc48-history-copy > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+#historia-interactiva .hc48-history-copy > span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #df627a;
+  box-shadow: 0 0 0 4px #ae192f2b;
+}
+#historia-interactiva .hc48-history-copy h3 { margin: 20px 0 14px; }
+#historia-interactiva .hc48-history-note {
+  margin-top: 23px;
+  font-size: 12px;
+  color: #667073;
+}
+
+@media (max-width: 1100px) {
+  #historia-interactiva .hc48-history-art {
+    min-height: 190px;
+    border-right: 0;
+    border-bottom: 1px solid #ffffff0c;
+  }
+  #historia-interactiva .hc48-art-year { font-size: clamp(46px, 6vw, 71px); }
+}
+@media (max-width: 650px) {
+  #historia-interactiva .hc48-history-nav { gap: 7px; padding: 0; }
+  #historia-interactiva .hc48-history-nav button {
+    min-height: 106px;
+    padding: 15px 7px 12px;
+    text-align: center;
+    border-radius: 9px;
+  }
+  #historia-interactiva .hc48-history-nav button::before { display: none; }
+  #historia-interactiva .hc48-history-nav button::after {
+    right: 8px;
+    top: 7px;
+    font-size: 13px;
+    transform: none;
+  }
+  #historia-interactiva .hc48-history-nav button:hover,
+  #historia-interactiva .hc48-history-nav button[aria-selected="true"] { transform: none; }
+  #historia-interactiva .hc48-history-nav button[aria-selected="true"] { box-shadow: inset 0 3px #ae192f, 0 9px 23px #15202312; }
+  #historia-interactiva .hc48-history-nav button:hover::after,
+  #historia-interactiva .hc48-history-nav button[aria-selected="true"]::after { transform: none; }
+  #historia-interactiva .hc48-history-nav strong { font-size: clamp(18px, 5vw, 25px); }
+  #historia-interactiva .hc48-history-nav small { font-size: 10px; }
+  #historia-interactiva .hc48-history-nav .hc48-history-index {
+    font-size: 8px;
+    line-height: 1.4;
+    letter-spacing: .04em;
+  }
+  #historia-interactiva .hc48-history-scene { min-height: 0; border-radius: 12px; }
+  #historia-interactiva .hc48-history-art { min-height: 185px; }
+  #historia-interactiva .hc48-history-copy { padding: 24px; }
+  #historia-interactiva .hc48-art-year { font-size: clamp(42px, 10vw, 62px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #historia-interactiva .hc48-history-nav button,
+  #historia-interactiva .hc48-history-nav button::after,
+  #historia-interactiva .hc48-history-meter { transition: none !important; }
+}
