@@ -1,0 +1,149 @@
+/* HUICHENG V6.12 | Solo página Global: cuarta opción Visión futura.
+   Rutas desde China a regiones ilustrativas; no indican operaciones ni planes confirmados. */
+
+/* Mantiene los dos segmentos del encabezado en su formato original. */
+.hc48-global-experience .hc48-global-copy h3 [data-hc48-title-prefix] {
+  color: #fff;
+}
+
+.hc48-global-experience .hc48-global-copy h3 [data-hc48-title-accent] {
+  color: #e0e2e1;
+}
+
+.hc48-global-experience.hc612-is-future .hc48-global-copy h3 [data-hc48-title-accent] {
+  color: #e36d82;
+}
+
+.hc48-country-controls button[data-hc48-country-btn="futuro"] {
+  border-color: #63434b;
+}
+
+.hc48-country-controls button[data-hc48-country-btn="futuro"][aria-pressed="true"] {
+  border-color: #d04460;
+  background: #35232a;
+}
+
+/* Transición ligera, sin interferir con los puntos interactivos existentes. */
+.hc612-future-network {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .5s ease;
+}
+
+.hc612-is-future .hc612-future-network {
+  opacity: 1;
+}
+
+.hc612-future-route {
+  fill: none;
+  /* Mismo rojo y trazo segmentado de las conexiones originales. */
+  stroke: #AE192F;
+  stroke-width: 2.6;
+  stroke-dasharray: 8 7;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  opacity: .96;
+  filter: drop-shadow(0 0 1.5px rgba(174, 25, 47, .38));
+}
+
+.hc612-is-future .hc612-future-route {
+  animation: hc612-route-motion 11s linear infinite;
+}
+
+/* Indicadores alineados sobre tierra; no son sedes confirmadas. */
+.hc612-future-pin {
+  opacity: 1;
+  filter: drop-shadow(0 0 2px rgba(174, 25, 47, .35));
+}
+
+.hc612-future-pin-ring {
+  fill: transparent;
+  stroke: #d84a62;
+  stroke-width: 1.8;
+  opacity: .95;
+}
+
+.hc612-future-pin-mid {
+  fill: rgba(174, 25, 47, .23);
+  stroke: #f1d4da;
+  stroke-width: 1;
+}
+
+.hc612-future-pin-core {
+  fill: #AE192F;
+}
+
+.hc612-future-pin-label {
+  fill: #f7f7f7;
+  font: 800 13px Manrope, Arial, sans-serif;
+  letter-spacing: .025em;
+  paint-order: stroke;
+  stroke: #141b1e;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.hc612-is-future .hc612-future-pin-ring {
+  animation: hc612-node-pulse 2.8s ease-in-out infinite alternate;
+}
+
+/* China es el punto de salida de todas las rutas futuras. */
+.hc612-is-future [data-hc48-pin="china"] .hc48-pin-ring,
+.hc612-is-future [data-hc48-pin="ecuador"] .hc48-pin-ring,
+.hc612-is-future [data-hc48-pin="mexico"] .hc48-pin-ring {
+  stroke: #d84a62;
+  stroke-width: 2;
+  opacity: 1;
+}
+
+.hc612-is-future [data-hc48-pin="china"] .hc48-pin-core,
+.hc612-is-future [data-hc48-pin="ecuador"] .hc48-pin-core,
+.hc612-is-future [data-hc48-pin="mexico"] .hc48-pin-core {
+  fill: #AE192F;
+}
+
+.hc612-is-future .hc48-arc {
+  opacity: 0;
+  animation: none;
+}
+
+.hc612-is-future .hc48-pin:not(.hc48-pin-on) {
+  opacity: .82;
+}
+
+.hc612-is-future .hc48-map-disclaimer {
+  color: #e6bac3;
+}
+
+@keyframes hc612-route-motion {
+  to { stroke-dashoffset: -140; }
+}
+
+@keyframes hc612-node-pulse {
+  from { stroke: #b92b42; opacity: .62; }
+  to { stroke: #ef9aac; opacity: 1; }
+}
+
+@media (max-width: 650px) {
+  .hc48-global-experience .hc48-country-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .hc48-global-experience .hc48-country-controls button {
+    min-height: 56px;
+    padding: 10px 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hc612-future-network {
+    transition: none;
+  }
+
+  .hc612-is-future .hc612-future-route,
+  .hc612-is-future .hc612-future-pin-ring {
+    animation: none;
+  }
+}

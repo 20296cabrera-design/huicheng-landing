@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="#111417" name="theme-color"/>
+    <meta content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales." name="description"/>
+    <link href="../assets/huicheng-02.png" rel="icon" type="image/png"/>
+    <title>Soluciones | HUICHENG</title>
+    <script>
+      (function () {
+        // Keep the loader on a new visit and F5, not on browser Back/Forward.
+        var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var navType = entry && entry.type;
+        if (!navType && performance.navigation) {
+          navType = performance.navigation.type === 2 ? 'back_forward' : performance.navigation.type === 1 ? 'reload' : 'navigate';
+        }
+        var reload = navType === 'reload', backForward = navType === 'back_forward';
+        var priorState = history.state && typeof history.state === 'object' ? history.state : {};
+        var alreadyVisited = priorState.__hcHistoryEntrySeen === true;
+        var internal = false;
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('hc-internal') === '1' && !reload) {
+            internal = true;
+            q.delete('hc-internal');
+            try {
+              history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+            }
+            catch (e) { }
+          }
+        }
+        catch (e) { }
+        try {
+          var last = JSON.parse(sessionStorage.getItem('hc-v3-nav') || 'null');
+          if (last && last.to === location.pathname && Date.now() - last.ts < 12000 && !reload)
+            internal = true;
+        }
+        catch (e) { }
+        var skipIntro = !reload && (internal || backForward || alreadyVisited);
+        window.__hcInternalEntry = skipIntro;
+        if (skipIntro && (internal || backForward || alreadyVisited))
+          document.documentElement.classList.add('hc-nav-arrival');
+        if (!skipIntro)
+          document.documentElement.classList.add('hc-intro');
+        try {
+          var state = history.state && typeof history.state === 'object' ? history.state : {};
+          if (state.__hcHistoryEntrySeen !== true) {
+            history.replaceState(Object.assign({}, state, { __hcHistoryEntrySeen: true }), '', location.href);
+          }
+        }
+        catch (e) { }
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/hc60-base.css">
+    <link rel="stylesheet" href="../css/hc60-polish.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div aria-label="Cargando HUICHENG" aria-live="off" class="loader loader-premium" role="status">
+      <div aria-hidden="true" class="loader-globe">
+      </div>
+      <div aria-hidden="true" class="loader-waves">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-a">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-b">
+      </div>
+      <span aria-hidden="true" class="loader-signal loader-signal-1"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-2"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-3"></span>
+      <div class="loader-premium-content">
+        <div class="loader-eyebrow">
+          <i aria-hidden="true"></i>
+          GLOBAL PARTNERS / HUICHENG
+          <i aria-hidden="true"></i>
+        </div>
+        <img
+          alt="HUICHENG — 辉程贸易"
+          class="loader-brand"
+          fetchpriority="high"
+          height="171"
+          src="../assets/huicheng-logo-negativo-carga.png"
+          width="520"
+          loading="eager"
+          decoding="async"
+        >
+        <p class="loader-tagline">DE ORIGEN A MERCADO</p>
+        <div class="loader-progress-row">
+          <div aria-hidden="true" class="loader-track">
+            <span class="loader-fill"></span>
+          </div>
+          <span aria-label="Progreso de la presentación" class="loader-percent">0%</span>
+        </div>
+        <div aria-hidden="true" class="loader-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a aria-label="HUICHENG: inicio" class="logo" href="../index.html"><img alt="HUICHENG" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async" loading="eager"></a>
+        <nav aria-label="Navegación principal" class="nav" id="nav-principal">
+          <a href="../index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a aria-current="page" href="servicios.html">Soluciones</a>
+          <a href="marcas.html">Marcas</a>
+          <a href="productos.html">Productos</a>
+          <a href="global.html">Global</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a>
+        <button aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-btn"><i></i><i></i><i></i></button>
+      </div>
+      <div aria-hidden="true" class="scroll-line">
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="eyebrow light">02 / HUICHENG GLOBAL PARTNERS</span>
+          <h1>OPERACIONES QUE<br/><em>CONECTAN VALOR.</em></h1>
+          <p>Desde el origen productivo hasta el mercado: una plataforma corporativa integrada.</p>
+        </div>
+        <span aria-hidden="true" class="side-number">02</span>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="head-pair">
+            <div>
+              <span class="eyebrow">MODELO DE OPERACIÓN</span>
+              <h2>TRES ETAPAS.<br/>UNA <span class="red">ESTRATEGIA.</span></h2>
+            </div>
+            <p>Los tres pilares del isotipo representan la conexión entre manufactura, operación y mercados.</p>
+          </div>
+          <div class="solution-row reveal" id="fabricas">
+            <span class="idx">01</span>
+            <h3>FÁBRICAS ↗</h3>
+            <p>Gestión de relaciones de manufactura y control de producción desde el origen, como base del abastecimiento internacional.</p>
+          </div>
+          <div class="solution-row reveal" id="plataforma">
+            <span class="idx">02</span>
+            <h3>PLATAFORMA ↗</h3>
+            <p>Integración de procesos, auditoría de mercadería, coordinación logística y optimización de la cadena de valor.</p>
+          </div>
+          <div class="solution-row reveal" id="mercados">
+            <span class="idx">03</span>
+            <h3>MERCADOS ↗</h3>
+            <p>Conexión con distribuidores, importadores y redes comerciales mediante un portafolio estructurado de marcas.</p>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="hc45-process-title" class="hc45-process" id="proceso-operativo">
+        <div class="wrap hc45-process-grid">
+          <div class="hc45-process-left reveal">
+            <span class="eyebrow light">DEL ORIGEN A LOS MERCADOS</span>
+            <h2 id="hc45-process-title">ASÍ SE ARTICULA<br/>LA <em>OPERACIÓN.</em></h2>
+            <p>Conoce cómo conectamos la manufactura, el control de calidad y la operación comercial.</p>
+            <span class="hc45-process-origin">FABRICACIÓN · CONTROL · LOGÍSTICA · MERCADOS</span>
+          </div>
+          <div class="hc45-process-right reveal">
+            <div aria-label="Etapas del proceso corporativo" class="hc45-step-controls" role="tablist">
+              <button aria-controls="hc45-process-panel" aria-selected="true" class="hc45-step" data-hc45-step="0" id="hc45-tab-0" role="tab" type="button"><span>01</span><strong>Origen</strong></button>
+              <button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="1" id="hc45-tab-1" role="tab" tabindex="-1" type="button"><span>02</span><strong>Control</strong></button>
+              <button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="2" id="hc45-tab-2" role="tab" tabindex="-1" type="button"><span>03</span><strong>Logística</strong></button>
+              <button aria-controls="hc45-process-panel" aria-selected="false" class="hc45-step" data-hc45-step="3" id="hc45-tab-3" role="tab" tabindex="-1" type="button"><span>04</span><strong>Mercados</strong></button>
+            </div>
+            <div aria-labelledby="hc45-tab-0" class="hc45-process-panel" id="hc45-process-panel" role="tabpanel" tabindex="0">
+              <div class="hc45-process-panel-top">
+                <span data-hc45-phase="">01 / MANUFACTURA</span>
+                <span aria-hidden="true" class="hc45-panel-graphic">01—04</span>
+              </div>
+              <h3 data-hc45-title="">GESTIÓN DESDE EL ORIGEN</h3>
+              <p data-hc45-description="">Relación directa con fabricantes y control de la manufactura desde el punto de origen.</p>
+              <a data-hc45-link="" href="contacto.html?tipo=consulta&amp;etapa=origen">CONVERSAR SOBRE ESTA ETAPA <span>↗</span></a>
+              <div aria-hidden="true" class="hc45-phase-progress">
+                <span data-hc45-bar=""></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="global-teaser">
+        <div class="wrap editorial-split">
+          <div class="photo-frame reveal">
+            <img alt="Mapa ilustrativo del contexto internacional" src="../assets/mapa-mundo.svg"/>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">PLATAFORMA INTEGRAL</span>
+            <h2>EL ALCANCE ES<br/><span class="red">UNA OPERACIÓN.</span></h2>
+            <p>Integramos marcas, manufactura, abastecimiento y exportación en una operación global.</p>
+            <a class="text-arrow" href="global.html">CONOCER NUESTRA PRESENCIA <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+      <section class="closing">
+        <div class="wrap">
+          <div>
+            <span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span>
+            <h2>CONECTEMOS<br/>OPORTUNIDADES.</h2>
+          </div>
+          <div>
+            <p>Conversemos sobre operaciones, marcas y oportunidades de colaboración.</p>
+            <a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img alt="HUICHENG" class="footer-logo" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async">
+            <p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p>
+            <span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span>
+          </div>
+          <div class="footer-nav">
+            <strong>EXPLORA</strong>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Soluciones</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="productos.html">Productos</a>
+            <a href="global.html">Presencia global</a>
+          </div>
+          <div class="footer-nav">
+            <strong>CONOCE MÁS</strong>
+            <a href="contacto.html">Contacto</a>
+            <a href="../index.html">Volver al inicio</a>
+            <a href="productos.html">Catálogo de productos</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 HUICHENG. Todos los derechos reservados.</span>
+          <span>Manufactura · Abastecimiento · Operaciones internacionales</span>
+        </div>
+      </div>
+    </footer>
+    <script defer="" src="../js/app.js">
+    </script>
+    <script src="../js/efectos-3d.js" defer>
+    </script>
+    <script src="../js/v48-experiencias.js" defer>
+    </script>
+    <script src="../js/hc49-visor.js" defer>
+    </script>
+    <script src="../js/hc49-cursor.js" defer>
+    </script>
+  </body>
+</html>

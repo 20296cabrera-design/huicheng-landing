@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="#111417" name="theme-color"/>
+    <meta content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales." name="description"/>
+    <link href="../assets/huicheng-02.png" rel="icon" type="image/png"/>
+    <title>Nosotros | HUICHENG</title>
+    <script>
+      (function () {
+        // Keep the loader on a new visit and F5, not on browser Back/Forward.
+        var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var navType = entry && entry.type;
+        if (!navType && performance.navigation) {
+          navType = performance.navigation.type === 2 ? 'back_forward' : performance.navigation.type === 1 ? 'reload' : 'navigate';
+        }
+        var reload = navType === 'reload', backForward = navType === 'back_forward';
+        var priorState = history.state && typeof history.state === 'object' ? history.state : {};
+        var alreadyVisited = priorState.__hcHistoryEntrySeen === true;
+        var internal = false;
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('hc-internal') === '1' && !reload) {
+            internal = true;
+            q.delete('hc-internal');
+            try {
+              history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+            }
+            catch (e) { }
+          }
+        }
+        catch (e) { }
+        try {
+          var last = JSON.parse(sessionStorage.getItem('hc-v3-nav') || 'null');
+          if (last && last.to === location.pathname && Date.now() - last.ts < 12000 && !reload)
+            internal = true;
+        }
+        catch (e) { }
+        var skipIntro = !reload && (internal || backForward || alreadyVisited);
+        window.__hcInternalEntry = skipIntro;
+        if (skipIntro && (internal || backForward || alreadyVisited))
+          document.documentElement.classList.add('hc-nav-arrival');
+        if (!skipIntro)
+          document.documentElement.classList.add('hc-intro');
+        try {
+          var state = history.state && typeof history.state === 'object' ? history.state : {};
+          if (state.__hcHistoryEntrySeen !== true) {
+            history.replaceState(Object.assign({}, state, { __hcHistoryEntrySeen: true }), '', location.href);
+          }
+        }
+        catch (e) { }
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/hc60-base.css">
+    <link rel="stylesheet" href="../css/hc511-timeline.css"/>
+    <link rel="stylesheet" href="../css/hc512-timeline.css"/>
+    <link rel="stylesheet" href="../css/hc60-polish.css">
+    <link rel="stylesheet" href="../css/hc68-nosotros.css">
+    <link rel="stylesheet" href="../css/hc69-eventos.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div aria-label="Cargando HUICHENG" aria-live="off" class="loader loader-premium" role="status">
+      <div aria-hidden="true" class="loader-globe">
+      </div>
+      <div aria-hidden="true" class="loader-waves">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-a">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-b">
+      </div>
+      <span aria-hidden="true" class="loader-signal loader-signal-1"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-2"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-3"></span>
+      <div class="loader-premium-content">
+        <div class="loader-eyebrow">
+          <i aria-hidden="true"></i>
+          GLOBAL PARTNERS / HUICHENG
+          <i aria-hidden="true"></i>
+        </div>
+        <img
+          alt="HUICHENG — 辉程贸易"
+          class="loader-brand"
+          fetchpriority="high"
+          height="171"
+          src="../assets/huicheng-logo-negativo-carga.png"
+          width="520"
+          loading="eager"
+          decoding="async"
+        >
+        <p class="loader-tagline">DE ORIGEN A MERCADO</p>
+        <div class="loader-progress-row">
+          <div aria-hidden="true" class="loader-track">
+            <span class="loader-fill"></span>
+          </div>
+          <span aria-label="Progreso de la presentación" class="loader-percent">0%</span>
+        </div>
+        <div aria-hidden="true" class="loader-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a aria-label="HUICHENG: inicio" class="logo" href="../index.html"><img alt="HUICHENG" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async" loading="eager"></a>
+        <nav aria-label="Navegación principal" class="nav" id="nav-principal">
+          <a href="../index.html">Inicio</a>
+          <a aria-current="page" href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Soluciones</a>
+          <a href="marcas.html">Marcas</a>
+          <a href="productos.html">Productos</a>
+          <a href="global.html">Global</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a>
+        <button aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-btn"><i></i><i></i><i></i></button>
+      </div>
+      <div aria-hidden="true" class="scroll-line">
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="eyebrow light">01 / HUICHENG GLOBAL PARTNERS</span>
+          <h1>NUESTRA HISTORIA.<br/><em>NUESTRA CONEXIÓN.</em></h1>
+          <p>Desde 2017, HUICHENG evoluciona con el crecimiento de sus operaciones y de las marcas que forman su ecosistema.</p>
+        </div>
+        <span aria-hidden="true" class="side-number">01</span>
+      </section>
+      <section class="section">
+        <div class="wrap editorial-split">
+          <div class="reveal">
+            <span class="eyebrow">NUESTRA IDENTIDAD</span>
+            <h2>LA EVOLUCIÓN<br/>DE UNA <span class="red">OPERACIÓN.</span></h2>
+            <p>HUICHENG surge de la consolidación y expansión de operaciones vinculadas al mercado de posventa de motocicletas. Su trayectoria se fortalece con el posicionamiento de XURI MOTOS.</p>
+            <p>Hoy su función corporativa se orienta al control de la cadena de suministro, la vinculación con fábricas y la articulación de múltiples marcas con identidad propia.</p>
+            <a class="text-arrow" href="servicios.html">CONOCER NUESTRAS SOLUCIONES <span>↗</span></a>
+          </div>
+          <figure class="photo-frame hc68-office-figure reveal">
+            <img
+              src="../assets/huicheng-oficina.jpg"
+              alt="Área de recepción con logotipo HUICHENG y mobiliario corporativo"
+              width="739"
+              height="415"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="hc68-office-caption">
+              <span>HUICHENG / ENTORNO CORPORATIVO</span>
+              <small>Organización, atención y conexiones comerciales.</small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="chronology hc48-history" id="historia-interactiva" aria-labelledby="hc48-history-title">
+        <div class="wrap">
+          <div class="hc48-section-intro">
+            <span class="eyebrow">TRAYECTORIA DE HUICHENG</span>
+            <h2 id="hc48-history-title">UNA HISTORIA DE <em>CONEXIONES.</em></h2>
+            <p>Desde el desarrollo de las operaciones hasta la plataforma integral proyectada. Selecciona un hito o desplázate para explorarlo.</p>
+          </div>
+          <div class="hc48-history-grid">
+            <div class="hc48-history-nav" role="tablist" aria-label="Hitos de trayectoria">
+              <span class="hc48-history-rail" aria-hidden="true"><span class="hc48-history-meter"></span></span>
+              <button role="tab" id="hc48-tab-2017" aria-controls="hc48-history-panel" type="button" data-hc48-milestone="0" aria-selected="true" tabindex="0"><span class="hc48-history-index">01 / ORIGEN</span><strong>2017</strong><small>Inicio operativo</small></button>
+              <button role="tab" id="hc48-tab-2026" aria-controls="hc48-history-panel" type="button" data-hc48-milestone="1" aria-selected="false" tabindex="-1"><span class="hc48-history-index">02 / CONSOLIDACIÓN</span><strong>2026</strong><small>Cadena de suministro</small></button>
+              <button role="tab" id="hc48-tab-future" aria-controls="hc48-history-panel" type="button" data-hc48-milestone="2" aria-selected="false" tabindex="-1"><span class="hc48-history-index">03 / PROYECCIÓN</span><strong>FUTURO</strong><small>Plataforma integral</small></button>
+            </div>
+            <div class="hc48-history-scene" id="hc48-history-panel" role="tabpanel" aria-labelledby="hc48-tab-2017" tabindex="0">
+              <div class="hc48-history-topline">
+                HUICHENG
+                <span data-hc48-history-counter>01 / 03</span>
+              </div>
+              <div class="hc48-history-art" aria-hidden="true">
+                <svg class="hc512-network" viewBox="0 0 380 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path class="hc512-network-base" d="M42 252 L102 198 L170 230 L231 127 L330 90 M102 198 L66 111 L171 67 L231 127 M170 230 L284 278 L330 205 L231 127"/>
+                  <path class="hc512-network-current" d="M42 252 L102 198 L170 230 L231 127 L330 90"/>
+                  <circle class="hc512-node hc512-node-start" cx="42" cy="252" r="5"/>
+                  <circle class="hc512-node hc512-node-start" cx="102" cy="198" r="6"/>
+                  <circle class="hc512-node hc512-node-start" cx="170" cy="230" r="5"/>
+                  <circle class="hc512-node hc512-node-mid" cx="66" cy="111" r="4"/>
+                  <circle class="hc512-node hc512-node-mid" cx="171" cy="67" r="4"/>
+                  <circle class="hc512-node hc512-node-mid" cx="231" cy="127" r="7"/>
+                  <circle class="hc512-node hc512-node-future" cx="330" cy="90" r="6"/>
+                  <circle class="hc512-node hc512-node-future" cx="284" cy="278" r="5"/>
+                  <circle class="hc512-node hc512-node-future" cx="330" cy="205" r="4"/>
+                </svg>
+                <span class="hc48-art-year" data-hc48-history-year>2017</span>
+                <span class="hc512-art-caption">HUICHENG / CONEXIONES</span>
+              </div>
+              <div class="hc48-history-copy">
+                <span data-hc48-history-kicker>GÉNESIS OPERATIVO</span>
+                <h3 data-hc48-history-heading>CRECIMIENTO DESDE EL ORIGEN.</h3>
+                <p data-hc48-history-description>HUICHENG surge del crecimiento de las operaciones en mercados como Ecuador y México, respaldado por el posicionamiento de XURI.</p>
+              </div>
+            </div>
+          </div>
+          <p class="hc48-history-note">Nuestra trayectoria conecta el origen de la empresa con su evolución actual y sus próximos objetivos.</p>
+        </div>
+      </section>
+      <section class="hc68-operations" aria-labelledby="hc68-operations-title">
+        <div class="wrap hc68-operations-grid">
+          <figure class="hc68-operations-figure reveal">
+            <img
+              src="../assets/huicheng-contenedores.webp"
+              alt="Composición corporativa de contenedores de carga con identidad HUICHENG"
+              width="2000"
+              height="1333"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>HUICHENG / CONEXIÓN INTERNACIONAL</figcaption>
+          </figure>
+          <div class="hc68-operations-content reveal">
+            <span class="eyebrow light">OPERACIONES Y LOGÍSTICA</span>
+            <h2 id="hc68-operations-title">DEL ORIGEN<br>A LOS <em>MERCADOS.</em></h2>
+            <p>Conectamos fabricantes, abastecimiento y mercados mediante una operación coordinada con visión internacional.</p>
+            <a href="servicios.html" class="text-arrow">CONOCER NUESTRAS SOLUCIONES <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="hc45-purpose-title" class="section hc45-purpose" id="mision-vision">
+        <div class="wrap">
+          <div class="hc45-purpose-heading reveal">
+            <span class="eyebrow">MISIÓN Y VISIÓN</span>
+            <h2 id="hc45-purpose-title">UN PROPÓSITO.<br/><span class="red">UNA DIRECCIÓN.</span></h2>
+            <p>Dos compromisos que guían la operación y su desarrollo internacional.</p>
+          </div>
+          <div class="hc45-purpose-grid">
+            <article class="hc45-purpose-card reveal">
+              <div class="hc45-purpose-top">
+                <span>01 / MISIÓN</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+              <h3>Conectar la fabricación con los mercados.</h3>
+              <p>Conectar la fabricación de alta calidad con los mercados globales mediante una plataforma integrada de productos, logística, tecnología y servicios, con el propósito de impulsar el crecimiento sostenible de distribuidores e importadores a través de soluciones eficientes, transparentes y rentables.</p>
+              <p>De esta manera, buscamos crear valor a largo plazo para clientes, proveedores, empleados y socios estratégicos.</p>
+            </article>
+            <article class="hc45-purpose-card hc45-purpose-card--dark reveal">
+              <div class="hc45-purpose-top">
+                <span>02 / VISIÓN</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+              <h3>Ser una plataforma de suministro confiable.</h3>
+              <p>Convertirnos en la plataforma de cadena de suministro más confiable de América Latina para el mercado de posventa de motocicletas y sus refacciones.</p>
+              <p>Integrar marcas, productos, tecnología, logística inteligente y operaciones internacionales para construir un ecosistema global.</p>
+            </article>
+          </div>
+          <div class="hc45-purpose-foot">
+            <span>NUESTRO COMPROMISO</span>
+            <a class="text-arrow" href="servicios.html">CONOCE EL MODELO OPERATIVO ↗</a>
+          </div>
+        </div>
+      </section>
+      <!-- HUICHENG V6.9 | Galería de actividades de la comunidad XURI.
+           Fotografías recortadas de la referencia proporcionada por el usuario. -->
+      <section class="hc69-community" aria-labelledby="hc69-community-title" id="comunidad-xuri">
+        <div class="wrap">
+          <div class="hc69-community-heading reveal">
+            <div>
+              <span class="eyebrow">NUESTRAS MARCAS / PERSONAS Y EXPERIENCIAS</span>
+              <h2 id="hc69-community-title">MÁS ALLÁ DE <span>LOS PRODUCTOS.</span></h2>
+            </div>
+            <p>Momentos de la comunidad XURI que acercan las marcas a las personas.</p>
+          </div>
+
+          <div class="hc69-community-grid">
+            <figure class="hc69-community-card reveal">
+              <div class="hc69-community-photo">
+                <img
+                  src="../assets/xuri-equipo-cochancay.jpg"
+                  alt="Participantes con camisetas de XURI reunidos en una actividad deportiva en La Troncal"
+                  width="1024" height="1024" loading="lazy" decoding="async"
+                >
+              </div>
+              <figcaption>
+                <span class="hc69-community-index">01 / DEPORTE</span>
+                <h3>Campeonato Sénior y Post 40</h3>
+                <p>XURI Ecuador apoyó como patrocinador la inauguración de este campeonato en La Troncal, promoviendo el deporte local.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="hc69-community-card reveal">
+              <div class="hc69-community-photo">
+                <img
+                  src="../assets/xuri-encuentro-comercial.jpg"
+                  alt="Representantes empresariales conversan frente a una exhibición de repuestos en un encuentro comercial"
+                  width="692" height="443" loading="lazy" decoding="async"
+                >
+              </div>
+              <figcaption>
+                <span class="hc69-community-index">02 / VÍNCULOS</span>
+                <h3>Cámara de Comercio de Guayaquil</h3>
+                <p>XURI S.A. participó en el 134.º aniversario de la institución, fortaleciendo relaciones con el sector empresarial.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="hc69-community-card reveal">
+              <div class="hc69-community-photo">
+                <img
+                  src="../assets/xuri-motocross-salto.jpg"
+                  alt="Piloto de motocross realizando un salto durante una competencia"
+                  width="1600" height="1064" loading="lazy" decoding="async"
+                >
+              </div>
+              <figcaption>
+                <span class="hc69-community-index">03 / MOTOCICLISMO</span>
+                <h3>Copa XURI — La Troncal, 2021</h3>
+                <p>Un encuentro de motociclismo que reunió a corredores, colaboradores y marcas locales.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="closing">
+        <div class="wrap">
+          <div>
+            <span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span>
+            <h2>LA CONEXIÓN<br/>EMPIEZA AQUÍ.</h2>
+          </div>
+          <div>
+            <p>Conversemos sobre operaciones, marcas y oportunidades de colaboración.</p>
+            <a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img alt="HUICHENG" class="footer-logo" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async">
+            <p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p>
+            <span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span>
+          </div>
+          <div class="footer-nav">
+            <strong>EXPLORA</strong>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Soluciones</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="productos.html">Productos</a>
+            <a href="global.html">Presencia global</a>
+          </div>
+          <div class="footer-nav">
+            <strong>CONOCE MÁS</strong>
+            <a href="contacto.html">Contacto</a>
+            <a href="../index.html">Volver al inicio</a>
+            <a href="productos.html">Catálogo de productos</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 HUICHENG. Todos los derechos reservados.</span>
+          <span>Manufactura · Abastecimiento · Operaciones internacionales</span>
+        </div>
+      </div>
+    </footer>
+    <script defer="" src="../js/app.js">
+    </script>
+    <script src="../js/efectos-3d.js" defer>
+    </script>
+    <script src="../js/v48-experiencias.js" defer>
+    </script>
+    <script src="../js/hc49-visor.js" defer>
+    </script>
+    <script src="../js/hc49-cursor.js" defer>
+    </script>
+  </body>
+</html>

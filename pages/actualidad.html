@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="theme-color" content="#111417">
+    <meta name="description" content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales.">
+    <link rel="icon" type="image/png" href="../assets/huicheng-02.png">
+    <title>Perspectivas | HUICHENG</title>
+    <script>
+      (function () {
+        // Keep the loader on a new visit and F5, not on browser Back/Forward.
+        var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var navType = entry && entry.type;
+        if (!navType && performance.navigation) {
+          navType = performance.navigation.type === 2 ? 'back_forward' : performance.navigation.type === 1 ? 'reload' : 'navigate';
+        }
+        var reload = navType === 'reload', backForward = navType === 'back_forward';
+        var priorState = history.state && typeof history.state === 'object' ? history.state : {};
+        var alreadyVisited = priorState.__hcHistoryEntrySeen === true;
+        var internal = false;
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('hc-internal') === '1' && !reload) {
+            internal = true;
+            q.delete('hc-internal');
+            try {
+              history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+            }
+            catch (e) { }
+          }
+        }
+        catch (e) { }
+        try {
+          var last = JSON.parse(sessionStorage.getItem('hc-v3-nav') || 'null');
+          if (last && last.to === location.pathname && Date.now() - last.ts < 12000 && !reload)
+            internal = true;
+        }
+        catch (e) { }
+        var skipIntro = !reload && (internal || backForward || alreadyVisited);
+        window.__hcInternalEntry = skipIntro;
+        if (skipIntro && (internal || backForward || alreadyVisited))
+          document.documentElement.classList.add('hc-nav-arrival');
+        if (!skipIntro)
+          document.documentElement.classList.add('hc-intro');
+        try {
+          var state = history.state && typeof history.state === 'object' ? history.state : {};
+          if (state.__hcHistoryEntrySeen !== true) {
+            history.replaceState(Object.assign({}, state, { __hcHistoryEntrySeen: true }), '', location.href);
+          }
+        }
+        catch (e) { }
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/hc60-base.css">
+    <link rel="stylesheet" href="../css/hc60-polish.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div class="loader loader-premium" role="status" aria-label="Cargando HUICHENG" aria-live="off">
+      <div class="loader-globe" aria-hidden="true">
+      </div>
+      <div class="loader-waves" aria-hidden="true">
+      </div>
+      <div class="loader-orbit loader-orbit-a" aria-hidden="true">
+      </div>
+      <div class="loader-orbit loader-orbit-b" aria-hidden="true">
+      </div>
+      <span class="loader-signal loader-signal-1" aria-hidden="true"></span>
+      <span class="loader-signal loader-signal-2" aria-hidden="true"></span>
+      <span class="loader-signal loader-signal-3" aria-hidden="true"></span>
+      <div class="loader-premium-content">
+        <div class="loader-eyebrow">
+          <i aria-hidden="true"></i>
+          GLOBAL PARTNERS / HUICHENG
+          <i aria-hidden="true"></i>
+        </div>
+        <img
+          class="loader-brand"
+          src="../assets/huicheng-logo-negativo-carga.png"
+          alt="HUICHENG — 辉程贸易"
+          width="520"
+          height="171"
+          fetchpriority="high"
+          loading="eager"
+          decoding="async"
+        >
+        <p class="loader-tagline">DE ORIGEN A MERCADO</p>
+        <div class="loader-progress-row">
+          <div class="loader-track" aria-hidden="true">
+            <span class="loader-fill"></span>
+          </div>
+          <span class="loader-percent" aria-label="Progreso de la presentación">0%</span>
+        </div>
+        <div class="loader-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="../index.html" class="logo" aria-label="HUICHENG: inicio"><img src="../assets/huicheng-02.png" alt="HUICHENG" width="1101" height="379" decoding="async" loading="eager"></a>
+        <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+          <a href="../index.html" >Inicio</a>
+          <a href="nosotros.html" >Nosotros</a>
+          <a href="servicios.html" >Soluciones</a>
+          <a href="marcas.html" >Marcas</a>
+          <a href="productos.html" >Productos</a>
+          <a href="global.html" >Global</a>
+          <a href="contacto.html" >Contacto</a>
+        </nav>
+        <a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal"><i></i><i></i><i></i></button>
+      </div>
+      <div class="scroll-line" aria-hidden="true">
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="eyebrow light">07 / HUICHENG GLOBAL PARTNERS</span>
+          <h1>NUEVAS MIRADAS.<br><em>MISMO PROPÓSITO.</em></h1>
+          <p>Conoce las ideas que impulsan nuestra evolución empresarial.</p>
+        </div>
+        <span class="side-number" aria-hidden="true">07</span>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="head-pair">
+            <div>
+              <span class="eyebrow">PERSPECTIVAS</span>
+              <h2>IDEAS QUE<br><span class="red">NOS CONECTAN.</span></h2>
+            </div>
+            <p>Nuestra identidad, operación y marcas, en una misma visión.</p>
+          </div>
+          <div class="insight-list">
+            <article class="insight">
+              <span class="over">01 / IDENTIDAD</span>
+              <h3>Origen de la marca.</h3>
+              <p>La identidad se define a partir de resultados tangibles, control estratégico y eficiencia en el mercado global.</p>
+              <a href="nosotros.html">VER NUESTRA HISTORIA ↗</a>
+            </article>
+            <article class="insight">
+              <span class="over">02 / OPERACIÓN</span>
+              <h3>Integración de la cadena de valor.</h3>
+              <p>La manufactura, la plataforma operativa y los mercados construyen un modelo de conexión integral.</p>
+              <a href="servicios.html">VER SOLUCIONES ↗</a>
+            </article>
+            <article class="insight">
+              <span class="over">03 / ECOSISTEMA</span>
+              <h3>Marcas con autonomía.</h3>
+              <p>Una arquitectura híbrida diferencia el papel de XURI MOTOS y de las marcas independientes del grupo.</p>
+              <a href="marcas.html">VER MARCAS ↗</a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="closing">
+        <div class="wrap">
+          <div>
+            <span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span>
+            <h2>MIRAMOS AL<br>FUTURO CONECTADOS.</h2>
+          </div>
+          <div>
+            <p>Conversemos sobre operaciones, marcas y oportunidades de colaboración.</p>
+            <a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img class="footer-logo" src="../assets/huicheng-02.png" alt="HUICHENG" width="1101" height="379" decoding="async">
+            <p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p>
+            <span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span>
+          </div>
+          <div class="footer-nav">
+            <strong>EXPLORA</strong>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Soluciones</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="productos.html">Productos</a>
+            <a href="global.html">Presencia global</a>
+          </div>
+          <div class="footer-nav">
+            <strong>CONOCE MÁS</strong>
+            <a href="contacto.html">Contacto</a>
+            <a href="../index.html">Volver al inicio</a>
+            <a href="productos.html">Catálogo de productos</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 HUICHENG. Todos los derechos reservados.</span>
+          <span>Manufactura · Abastecimiento · Operaciones internacionales</span>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/app.js" defer>
+    </script>
+    <script src="../js/efectos-3d.js" defer>
+    </script>
+    <script src="../js/v48-experiencias.js" defer>
+    </script>
+    <script src="../js/hc49-visor.js" defer>
+    </script>
+    <script src="../js/hc49-cursor.js" defer>
+    </script>
+  </body>
+</html>

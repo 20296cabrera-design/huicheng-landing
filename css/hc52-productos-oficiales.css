@@ -1,0 +1,624 @@
+/* HUICHENG · Colección de categorías presentes en su web pública. Paleta 2026. */
+
+.hc52-section {
+  background: #f4f5f3;
+  padding: 82px 0 104px;
+  color: #191d1f;
+}
+
+.hc52-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  padding-bottom: 34px;
+  border-bottom: 1px solid #d1d5d2;
+  margin-bottom: 28px;
+}
+
+.hc52-heading h2 {
+  font-family: Manrope,Arial,sans-serif;
+  font-weight: 850;
+  font-size: clamp(32px,4.3vw,60px);
+  line-height: 1.08;
+  letter-spacing: -.055em;
+  margin: 15px 0 0;
+  color: #161a1c;
+}
+
+.hc52-heading h2 em {
+  font-style: normal;
+  color: #AE192F;
+}
+
+.hc52-heading>p {
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 330px;
+  margin: 0;
+  color: #60666a;
+}
+
+.hc52-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.hc52-product {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dce0de;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+
+.hc52-product:hover,.hc52-product:focus-within {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(15,20,22,.11);
+  border-color: #bfc4c1;
+}
+
+.hc52-media {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height: 238px;
+  min-height: 238px;
+  border: 0;
+  border-bottom: 1px solid #eaedeb;
+  padding: 19px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 45%,#fff 35%,#f3f4f2 100%);
+  cursor: zoom-in;
+  color: #8b9294;
+}
+
+.hc52-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform .42s cubic-bezier(.2,.7,.2,1);
+  filter: none;
+  opacity: 1;
+}
+
+.hc52-product:hover .hc52-media img {
+  transform: scale(1.06);
+}
+
+.hc52-zoom-icon {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #cbd0cd;
+  background: #fff;
+  color: #AE192F;
+  font-size: 19px;
+  line-height: 30px;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: .22s;
+  pointer-events: none;
+}
+
+.hc52-product:hover .hc52-zoom-icon,.hc52-media:focus-visible .hc52-zoom-icon {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hc52-photo-fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 11px;
+  color: #7b8385;
+  background: #f1f3f2;
+}
+
+.hc52-media.hc52-unavailable img {
+  display: none;
+}
+
+.hc52-media.hc52-unavailable .hc52-photo-fallback {
+  display: flex;
+}
+
+.hc52-card-copy {
+  padding: 21px 21px 19px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.hc52-kind {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-weight: 750;
+  color: #AE192F;
+}
+
+.hc52-card-copy h3 {
+  font-family: Manrope,Arial,sans-serif;
+  margin: 8px 0 26px;
+  font-size: clamp(18px,1.7vw,24px);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+  color: #202426;
+}
+
+.hc52-card-copy a {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #e0e3e1;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  font-weight: 800;
+  letter-spacing: .06em;
+  color: #2e3537;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.hc52-card-copy a:hover,.hc52-card-copy a:focus-visible {
+  color: #AE192F;
+}
+
+.hc52-dialog {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: white;
+  max-width: calc(100vw - 40px);
+  width: min(1000px,calc(100vw - 40px));
+  max-height: calc(100dvh - 30px);
+  overflow: hidden;
+}
+
+.hc52-dialog::backdrop {
+  background: rgba(5,9,10,.89);
+  backdrop-filter: blur(8px);
+}
+
+.hc52-dialog-inner {
+  background: #121618;
+  border: 1px solid #51585b;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 30px);
+}
+
+.hc52-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 21px;
+  border-bottom: 1px solid #303739;
+  gap: 15px;
+}
+
+.hc52-dialog-header strong {
+  font-size: 14px;
+  letter-spacing: .06em;
+}
+
+.hc52-dialog-header button {
+  border: 1px solid #565e60;
+  background: transparent;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.hc52-dialog-image {
+  height: min(70vh,640px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #f5f6f4;
+  position: relative;
+  touch-action: pan-y;
+  cursor: zoom-in;
+}
+
+.hc52-dialog-image img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  transform: scale(var(--hc52-zoom,1));
+  transform-origin: var(--hc52-px,50%) var(--hc52-py,50%);
+  transition: transform .1s ease-out;
+}
+
+.hc52-dialog-image:has(img.hc52-failed) {
+  background: #f1f2f0;
+}
+
+.hc52-dialog-error {
+  color: #3c4244;
+  text-align: center;
+  font-size: 13px;
+  padding: 22px;
+}
+
+.hc52-dialog-footer {
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  font-size: 11px;
+  color: #b2b8b7;
+}
+
+.hc52-dialog-footer a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 750;
+  letter-spacing: .06em;
+}
+
+.hc52-dialog-footer a:hover {
+  color: #f0a4ad;
+}
+
+@media(max-width:1080px) {
+  .hc52-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+}
+
+@media(max-width:760px) {
+  .hc52-section {
+    padding: 55px 0 66px;
+  }
+  .hc52-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 11px;
+  }
+  .hc52-heading {
+    display: block;
+  }
+  .hc52-heading>p {
+    margin-top: 15px;
+  }
+  .hc52-media {
+    height: 190px;
+    min-height: 190px;
+    padding: 11px;
+  }
+  .hc52-card-copy {
+    padding: 14px;
+  }
+  .hc52-card-copy h3 {
+    font-size: 19px;
+    min-height: 46px;
+    margin-bottom: 15px;
+  }
+  .hc52-zoom-icon {
+    opacity: 1;
+    transform: none;
+  }
+  .hc52-dialog-footer span {
+    display: none;
+  }
+}
+
+@media(max-width:410px) {
+  .hc52-grid {
+    grid-template-columns: 1fr;
+  }
+  .hc52-media {
+    height: 230px;
+    min-height: 230px;
+  }
+  .hc52-card-copy h3 {
+    min-height: 0;
+  }
+}
+
+@media(hover:none) {
+  .hc52-product:hover {
+    transform: none;
+  }
+  .hc52-product:hover .hc52-media img {
+    transform: none;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .hc52-product,.hc52-media img,.hc52-zoom-icon {
+    transition: none!important;
+    transform: none!important;
+  }
+}
+
+/* V5.3 - Vista directa del producto: sin botones de ampliación ni barras. */
+
+.hc52-media {
+  perspective: 950px;
+  isolation: isolate;
+  cursor: zoom-in;
+}
+
+.hc52-media img {
+  transform: perspective(1000px) rotateX(var(--thumb-rx,0deg)) rotateY(var(--thumb-ry,0deg));
+  transition: transform .28s cubic-bezier(.18,.75,.2,1),filter .25s;
+}
+
+.hc52-product:hover .hc52-media img {
+  transform: perspective(1000px) rotateX(var(--thumb-rx,0deg)) rotateY(var(--thumb-ry,0deg)) scale(1.045);
+}
+
+.hc52-media:focus-visible {
+  outline: 3px solid #AE192F;
+  outline-offset: -4px;
+}
+
+.hc52-media.hc52-unavailable {
+  cursor: default;
+}
+
+.hc52-dialog {
+  width: min(1200px,calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 24px);
+}
+
+.hc52-dialog-inner {
+  max-height: calc(100dvh - 24px);
+  border: 1px solid #343c3f;
+  background: #121719;
+}
+
+.hc52-dialog-image {
+  height: min(77dvh,780px);
+  min-height: 260px;
+  perspective: 1100px;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+  background: radial-gradient(ellipse at 50% 45%,#fafaf9,#e6e9e6);
+  isolation: isolate;
+}
+
+.hc52-dialog-image.is-dragging {
+  cursor: grabbing;
+}
+
+.hc52-dialog-image img {
+  display: block;
+  position: relative;
+  max-width: 90%;
+  max-height: 88%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+  transform-origin: center;
+  transform: translate3d(var(--product-pan-x,0px),var(--product-pan-y,0px),0px) rotateX(var(--product-tilt-x,0deg)) rotateY(var(--product-tilt-y,0deg)) scale(var(--product-scale,1));
+  transition: transform .15s ease-out;
+  filter: drop-shadow(0 18px 25px rgba(0,0,0,.12));
+}
+
+.hc52-dialog-image.is-dragging img {
+  transition: none;
+}
+
+.hc52-dialog-footer {
+  justify-content: flex-end;
+}
+
+.hc52-dialog-footer a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.product-viewer-open {
+  overflow: hidden;
+}
+
+@media(max-width:760px) {
+  .hc52-dialog {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+  }
+  .hc52-dialog-inner {
+    max-height: calc(100dvh - 16px);
+  }
+  .hc52-dialog-image {
+    height: min(67dvh,620px);
+  }
+  .hc52-dialog-image img {
+    max-width: 93%;
+    max-height: 92%;
+  }
+}
+
+@media(hover:none),(pointer:coarse) {
+  .hc52-product:hover .hc52-media img {
+    transform: none;
+  }
+  .hc52-media img {
+    transform: none!important;
+  }
+  .hc52-dialog-image {
+    cursor: grab;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .hc52-media img,.hc52-dialog-image img {
+    transition: none!important;
+  }
+  .hc52-dialog-image img {
+    transform: translate3d(var(--product-pan-x,0px),var(--product-pan-y,0px),0) scale(var(--product-scale,1));
+  }
+}
+
+/* Fix V5.4: Restore full product gallery styling and properly sized cards. */
+
+.hc52-section .hc52-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.hc52-section .hc52-product {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  background: #fff;
+}
+
+.hc52-section .hc52-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 238px;
+  min-height: 238px;
+  padding: 19px;
+  overflow: hidden;
+  border: 0;
+  border-bottom: 1px solid #eaedeb;
+}
+
+.hc52-section .hc52-media img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.hc52-dialog-image:focus-visible {
+  outline: 2px solid #AE192F;
+  outline-offset: -2px;
+}
+
+@media(max-width:1080px) {
+  .hc52-section .hc52-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+}
+
+@media(max-width:760px) {
+  .hc52-section .hc52-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 11px;
+  }
+  .hc52-section .hc52-media {
+    height: 190px;
+    min-height: 190px;
+    padding: 11px;
+  }
+}
+
+@media(max-width:410px) {
+  .hc52-section .hc52-grid {
+    grid-template-columns: 1fr;
+  }
+  .hc52-section .hc52-media {
+    height: 230px;
+    min-height: 230px;
+  }
+}
+
+/* V5.8 - Ajuste final para PRODUCTOS DESTACADOS:
+   fotos centradas visualmente y SIN efecto 3D en las tarjetas. */
+
+.hc52-section .hc52-product {
+  border-radius: 0;
+}
+
+.hc52-section .hc52-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  justify-content: center;
+  width: 100%;
+  height: 238px;
+  min-height: 238px;
+  padding: 18px;
+  background: radial-gradient(circle at 50% 44%, #ffffff 0%, #f7f8f6 52%, #eef1ee 100%);
+  overflow: hidden;
+}
+
+.hc52-section .hc52-media img {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: calc(100% - 4px);
+  max-height: calc(100% - 4px);
+  margin: auto;
+  align-self: center;
+  justify-self: center;
+  object-fit: contain;
+  object-position: center center;
+  transform: none !important;
+  filter: none;
+}
+
+.hc52-section .hc52-product:hover .hc52-media img,
+.hc52-section .hc52-product:focus-within .hc52-media img,
+.hc52-section .hc52-media:hover img,
+.hc52-section .hc52-media:focus-visible img {
+  transform: none !important;
+}
+
+.hc52-section .hc52-product:hover,
+.hc52-section .hc52-product:focus-within {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 760px) {
+  .hc52-section .hc52-media {
+    height: 196px;
+    min-height: 196px;
+    padding: 14px;
+  }
+  .hc52-section .hc52-media img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
+
+@media (max-width: 410px) {
+  .hc52-section .hc52-media {
+    height: 228px;
+    min-height: 228px;
+  }
+}

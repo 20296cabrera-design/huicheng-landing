@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="#111417" name="theme-color"/>
+    <meta content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales." name="description"/>
+    <link href="../assets/huicheng-02.png" rel="icon" type="image/png"/>
+    <title>Productos | HUICHENG</title>
+    <script>
+      (function () {
+        // Keep the loader on a new visit and F5, not on browser Back/Forward.
+        var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var navType = entry && entry.type;
+        if (!navType && performance.navigation) {
+          navType = performance.navigation.type === 2 ? 'back_forward' : performance.navigation.type === 1 ? 'reload' : 'navigate';
+        }
+        var reload = navType === 'reload', backForward = navType === 'back_forward';
+        var priorState = history.state && typeof history.state === 'object' ? history.state : {};
+        var alreadyVisited = priorState.__hcHistoryEntrySeen === true;
+        var internal = false;
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('hc-internal') === '1' && !reload) {
+            internal = true;
+            q.delete('hc-internal');
+            try {
+              history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+            }
+            catch (e) { }
+          }
+        }
+        catch (e) { }
+        try {
+          var last = JSON.parse(sessionStorage.getItem('hc-v3-nav') || 'null');
+          if (last && last.to === location.pathname && Date.now() - last.ts < 12000 && !reload)
+            internal = true;
+        }
+        catch (e) { }
+        var skipIntro = !reload && (internal || backForward || alreadyVisited);
+        window.__hcInternalEntry = skipIntro;
+        if (skipIntro && (internal || backForward || alreadyVisited))
+          document.documentElement.classList.add('hc-nav-arrival');
+        if (!skipIntro)
+          document.documentElement.classList.add('hc-intro');
+        try {
+          var state = history.state && typeof history.state === 'object' ? history.state : {};
+          if (state.__hcHistoryEntrySeen !== true) {
+            history.replaceState(Object.assign({}, state, { __hcHistoryEntrySeen: true }), '', location.href);
+          }
+        }
+        catch (e) { }
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/hc60-base.css">
+    <link href="../css/hc52-productos-oficiales.css" rel="stylesheet"/>
+    <link href="../css/hc55-visor-cristal.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/hc60-polish.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div aria-label="Cargando HUICHENG" aria-live="off" class="loader loader-premium" role="status">
+      <div aria-hidden="true" class="loader-globe">
+      </div>
+      <div aria-hidden="true" class="loader-waves">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-a">
+      </div>
+      <div aria-hidden="true" class="loader-orbit loader-orbit-b">
+      </div>
+      <span aria-hidden="true" class="loader-signal loader-signal-1"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-2"></span>
+      <span aria-hidden="true" class="loader-signal loader-signal-3"></span>
+      <div class="loader-premium-content">
+        <div class="loader-eyebrow">
+          <i aria-hidden="true"></i>
+          GLOBAL PARTNERS / HUICHENG
+          <i aria-hidden="true"></i>
+        </div>
+        <img
+          alt="HUICHENG — 辉程贸易"
+          class="loader-brand"
+          fetchpriority="high"
+          height="171"
+          src="../assets/huicheng-logo-negativo-carga.png"
+          width="520"
+          loading="eager"
+          decoding="async"
+        >
+        <p class="loader-tagline">DE ORIGEN A MERCADO</p>
+        <div class="loader-progress-row">
+          <div aria-hidden="true" class="loader-track">
+            <span class="loader-fill"></span>
+          </div>
+          <span aria-label="Progreso de la presentación" class="loader-percent">0%</span>
+        </div>
+        <div aria-hidden="true" class="loader-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a aria-label="HUICHENG: inicio" class="logo" href="../index.html"><img alt="HUICHENG" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async" loading="eager"></a>
+        <nav aria-label="Navegación principal" class="nav" id="nav-principal">
+          <a href="../index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Soluciones</a>
+          <a href="marcas.html">Marcas</a>
+          <a aria-current="page" href="productos.html">Productos</a>
+          <a href="global.html">Global</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a>
+        <button aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-btn"><i></i><i></i><i></i></button>
+      </div>
+      <div aria-hidden="true" class="scroll-line">
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="eyebrow light">HUICHENG / PRODUCTOS</span>
+          <h1>NUESTRO<br/><em>PORTAFOLIO.</em></h1>
+          <p>Repuestos, indumentaria y accesorios de las marcas del grupo.</p>
+        </div>
+        <span aria-hidden="true" class="side-number">04</span>
+      </section>
+      <section aria-label="Filtros de catálogo" class="catalog-tools" id="catalogo">
+        <div class="wrap catalog-tools-inner">
+          <div aria-label="Filtrar por marca" class="filters" role="group">
+            <button aria-pressed="true" class="filter" data-filter="todos" type="button">TODOS</button>
+            <button aria-pressed="false" class="filter" data-filter="xuri" type="button">XURI MOTOS</button>
+            <button aria-pressed="false" class="filter" data-filter="orijinaru" type="button">ORIJINARU</button>
+            <button aria-pressed="false" class="filter" data-filter="horux" type="button">HORUX</button>
+            <button aria-pressed="false" class="filter" data-filter="accexuri" type="button">ACCEXURI</button>
+          </div>
+          <span aria-live="polite" class="catalog-count" data-product-count="">4 marcas visibles</span>
+        </div>
+      </section>
+      <section aria-labelledby="hc50-title" class="catalog-items hc50-catalog">
+        <div class="wrap">
+          <div class="catalog-intro hc50-intro">
+            <div>
+              <span class="eyebrow">PORTAFOLIO / HUICHENG GLOBAL PARTNERS</span>
+              <h2 id="hc50-title">PRODUCTOS POR <em>MARCA.</em></h2>
+            </div>
+            <p>Conoce las marcas del grupo y sus líneas de productos.</p>
+          </div>
+          <div class="catalog-grid hc50-grid">
+            <article class="catalog-card hc50-card hc50-wide reveal" data-product-brand="xuri">
+              <div class="catalog-art dark hc50-art hc50-art-xuri">
+                <img
+                  alt="Composición visual del portafolio XURI MOTOS proporcionada con los materiales corporativos"
+                  loading="lazy"
+                  src="../assets/xuri-products.webp"
+                  width="1200"
+                  height="740"
+                  decoding="async"
+                >
+                <span aria-hidden="true" class="hc50-art-caption">PORTAFOLIO / XURI MOTOS</span>
+              </div>
+              <div class="catalog-info hc50-body">
+                <span class="over">01 / MARCA PRINCIPAL</span>
+                <h3>XURI MOTOS</h3>
+                <p>Repuestos y soluciones mecánicas para motocicletas, organizados en cuatro familias. Incluye opciones para mantenimiento, alto rendimiento y rotación comercial.</p>
+                <div class="hc50-family-head">
+                  EXPLORAR LAS FAMILIAS
+                </div>
+                <div aria-label="Familias de XURI MOTOS" class="hc50-family-links">
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=xuri&amp;linea=XURI%20MOTOS%20PREMIUM"><strong>PREMIUM</strong><small>Alta rotación y volumen</small><span aria-hidden="true">↗</span></a>
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=xuri&amp;linea=XURI%20MOTOS%20RACING"><strong>RACING</strong><small>Rendimiento técnico</small><span aria-hidden="true">↗</span></a>
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=xuri&amp;linea=XURI%20MOTOS%20TIRES"><strong>TIRES</strong><small>Llantas y accesorios</small><span aria-hidden="true">↗</span></a>
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=xuri&amp;linea=XURIMOTOS"><strong>XURIMOTOS</strong><small>Motores y mecánica</small><span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="catalog-card hc50-card reveal" data-product-brand="orijinaru">
+              <div class="catalog-art hc50-art hc50-art-light">
+                <img alt="Fotografía de componentes del portafolio ORIJINARU" loading="lazy" src="../assets/orijinaru-products.webp" width="1024" height="749" decoding="async">
+              </div>
+              <div class="catalog-info hc50-body">
+                <span class="over">02 / MARCA INDEPENDIENTE</span>
+                <h3>ORIJINARU</h3>
+                <p>Repuestos genuinos y precisión técnica para un mantenimiento confiable y un desempeño constante.</p>
+                <a class="hc50-cta" href="contacto.html?tipo=cotizacion&amp;interes=orijinaru&amp;linea=ORIJINARU">CONSULTAR REPUESTOS <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="catalog-card hc50-card reveal" data-product-brand="horux">
+              <div class="catalog-art hc50-art hc50-art-light">
+                <img alt="Presentación de indumentaria y accesorios de la marca HORUX" loading="lazy" src="../assets/horux-products.webp" width="1024" height="625" decoding="async">
+              </div>
+              <div class="catalog-info hc50-body">
+                <span class="over">03 / MARCA INDEPENDIENTE</span>
+                <h3>HORUX</h3>
+                <p>Indumentaria y estilo de vida para la cultura rider, con enfoque en imagen, protección y personalidad.</p>
+                <a class="hc50-cta" href="contacto.html?tipo=cotizacion&amp;interes=horux&amp;linea=HORUX">CONSULTAR INDUMENTARIA <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="catalog-card hc50-card hc50-wide hc50-accexuri reveal" data-product-brand="accexuri">
+              <div class="catalog-art hc50-art hc50-art-accexuri">
+                <img alt="Manga protectora mostrada en el material oficial de ACCEXURI" loading="lazy" src="../assets/accexuri-manga.webp" width="900" height="800" decoding="async">
+              </div>
+              <div class="catalog-info hc50-body">
+                <span class="over">04 / MARCA INDEPENDIENTE</span>
+                <h3>ACCEXURI</h3>
+                <p>Accesorios para motociclistas y desarrollo de nuevos productos, con líneas PRO y XTREME pensadas para uso diario, especialización y presencia de marca.</p>
+                <div class="hc50-family-head">
+                  LÍNEAS DE ACCEXURI
+                </div>
+                <div aria-label="Líneas de ACCEXURI" class="hc50-family-links hc50-family-two">
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=accexuri&amp;linea=ACCEXURI%20PRO"><strong>PRO</strong><small>Línea de especialización</small><span aria-hidden="true">↗</span></a>
+                  <a href="contacto.html?tipo=cotizacion&amp;interes=accexuri&amp;linea=ACCEXURI%20XTREME"><strong>XTREME</strong><small>Línea de especialización</small><span aria-hidden="true">↗</span></a>
+                </div>
+                <a class="hc50-cta" href="contacto.html?tipo=cotizacion&amp;interes=accexuri&amp;linea=ACCEXURI">CONSULTAR ACCESORIOS <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="hc52-heading" class="hc52-section" id="productos-destacados">
+        <div class="wrap">
+          <div class="hc52-heading">
+            <div>
+              <span class="eyebrow">HUICHENG / CATÁLOGO</span>
+              <h2 id="hc52-heading">PRODUCTOS <em>DESTACADOS.</em></h2>
+            </div>
+            <p>Explora nuestra selección de repuestos y accesorios para motocicletas.</p>
+          </div>
+          <div class="hc52-grid">
+            <article class="hc52-product" data-hc52-name="Amortiguadores" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/AMORTIGUADOR.png">
+              <button aria-label="Ampliar imagen de Amortiguadores" class="hc52-media" data-hc52-view="" title="Ver imagen de Amortiguadores" type="button">
+<img alt="Amortiguadores del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/AMORTIGUADOR.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Suspensión</span>
+                <h3>Amortiguadores</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Amortiguadores">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Bobinas de bujía" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/BOBINA-BUJIA.png">
+              <button aria-label="Ampliar imagen de Bobinas de bujía" class="hc52-media" data-hc52-view="" title="Ver imagen de Bobinas de bujía" type="button">
+<img alt="Bobinas de bujía del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/BOBINA-BUJIA.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Encendido</span>
+                <h3>Bobinas de bujía</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Bobina%20de%20buj%C3%ADa">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Baterías" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/BATERIA.png">
+              <button aria-label="Ampliar imagen de Baterías" class="hc52-media" data-hc52-view="" title="Ver imagen de Baterías" type="button">
+<img alt="Baterías del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/BATERIA.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Sistema eléctrico</span>
+                <h3>Baterías</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Bater%C3%ADas">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Cabezotes" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/CABEZOTE.png">
+              <button aria-label="Ampliar imagen de Cabezotes" class="hc52-media" data-hc52-view="" title="Ver imagen de Cabezotes" type="button">
+<img alt="Cabezotes del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/CABEZOTE.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Motor</span>
+                <h3>Cabezotes</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Cabezotes">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Aros" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/ARO.png">
+              <button aria-label="Ampliar imagen de Aros" class="hc52-media" data-hc52-view="" title="Ver imagen de Aros" type="button">
+<img alt="Aros del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/ARO.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Motor</span>
+                <h3>Aros</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Aros">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Válvulas" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/VALVULAS.png">
+              <button aria-label="Ampliar imagen de Válvulas" class="hc52-media" data-hc52-view="" title="Ver imagen de Válvulas" type="button">
+<img alt="Válvulas del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/VALVULAS.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Motor</span>
+                <h3>Válvulas</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=V%C3%A1lvulas">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="hc52-product" data-hc52-name="Cascos" data-hc52-product="" data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/CASCO.png">
+              <button aria-label="Ampliar imagen de Cascos" class="hc52-media" data-hc52-view="" title="Ver imagen de Cascos" type="button">
+<img alt="Cascos del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/CASCO.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Protección</span>
+                <h3>Cascos</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Cascos">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article
+              class="hc52-product"
+              data-hc52-name="Bobinas de campo"
+              data-hc52-product=""
+              data-hc52-url="https://huicheng-global.com/wp-content/uploads/2025/12/BOBINA-DE-CAMPO.png"
+            >
+              <button aria-label="Ampliar imagen de Bobinas de campo" class="hc52-media" data-hc52-view="" title="Ver imagen de Bobinas de campo" type="button">
+<img alt="Bobinas de campo del catálogo publicado por HUICHENG Global" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://huicheng-global.com/wp-content/uploads/2025/12/BOBINA-DE-CAMPO.png"/>
+<span aria-hidden="true" class="hc52-photo-fallback"><svg height="54" viewbox="0 0 100 100" width="54" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="58" rx="4" stroke="currentColor" stroke-width="2" width="72" x="14" y="21"></rect><circle cx="34" cy="42" fill="none" r="6" stroke="currentColor" stroke-width="2"></circle><path d="m17 69 21-20 17 15 11-11 18 16" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span>Imagen no disponible</span></span>
+
+</button>
+              <div class="hc52-card-copy">
+                <span class="hc52-kind">Sistema eléctrico</span>
+                <h3>Bobinas de campo</h3>
+                <a href="contacto.html?tipo=cotizacion&amp;linea=Bobinas%20de%20campo">Consultar producto <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <dialog aria-label="Imagen de producto ampliada" class="hc52-dialog" id="hc52-dialog">
+        <div class="hc52-dialog-inner">
+          <div class="hc52-dialog-header">
+            <strong id="hc52-dialog-title">Producto</strong>
+            <button aria-label="Cerrar imagen" id="hc52-close" type="button">✕</button>
+          </div>
+          <div aria-label="Mueve o arrastra para inclinar la imagen, usa la rueda del mouse para acercarla y haz doble clic para restablecerla" class="hc52-dialog-image" tabindex="0">
+            <img alt="" draggable="false" id="hc52-dialog-img"/>
+            <div class="hc52-dialog-error" hidden="" id="hc52-dialog-error">
+              Imagen no disponible. Puedes consultar este producto desde el catálogo.
+            </div>
+          </div>
+          <div class="hc52-dialog-footer">
+            <span>Arrastra para explorar · Rueda para acercar</span>
+            <a href="contacto.html" id="hc52-dialog-consult">Consultar producto ↗</a>
+          </div>
+        </div>
+      </dialog>
+      <section class="closing">
+        <div class="wrap">
+          <div>
+            <span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span>
+            <h2>¿BUSCAS UNA<br/>LÍNEA ESPECÍFICA?</h2>
+          </div>
+          <div>
+            <p>Podemos conversar sobre las categorías de productos y las posibilidades de colaboración comercial.</p>
+            <a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img alt="HUICHENG" class="footer-logo" src="../assets/huicheng-02.png" width="1101" height="379" decoding="async">
+            <p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p>
+            <span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span>
+          </div>
+          <div class="footer-nav">
+            <strong>EXPLORA</strong>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Soluciones</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="productos.html">Productos</a>
+            <a href="global.html">Presencia global</a>
+          </div>
+          <div class="footer-nav">
+            <strong>CONOCE MÁS</strong>
+            <a href="contacto.html">Contacto</a>
+            <a href="../index.html">Volver al inicio</a>
+            <a href="productos.html">Catálogo de productos</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 HUICHENG. Todos los derechos reservados.</span>
+          <span>Manufactura · Abastecimiento · Operaciones internacionales</span>
+        </div>
+      </div>
+    </footer>
+    <script defer="" src="../js/app.js">
+    </script>
+    <script defer="" src="../js/efectos-3d.js">
+    </script>
+    <script defer="" src="../js/v48-experiencias.js">
+    </script>
+    <script defer="" src="../js/hc49-cursor.js">
+    </script>
+    <script defer="" src="../js/hc52-productos-oficiales.js">
+    </script>
+  </body>
+</html>

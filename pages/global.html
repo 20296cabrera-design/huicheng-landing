@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="theme-color" content="#111417">
+    <meta name="description" content="HUICHENG — Plataforma integral de manufactura, abastecimiento y conexiones internacionales.">
+    <link rel="icon" type="image/png" href="../assets/huicheng-02.png">
+    <title>Global | HUICHENG</title>
+    <script>
+      (function () {
+        // Keep the loader on a new visit and F5, not on browser Back/Forward.
+        var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var navType = entry && entry.type;
+        if (!navType && performance.navigation) {
+          navType = performance.navigation.type === 2 ? 'back_forward' : performance.navigation.type === 1 ? 'reload' : 'navigate';
+        }
+        var reload = navType === 'reload', backForward = navType === 'back_forward';
+        var priorState = history.state && typeof history.state === 'object' ? history.state : {};
+        var alreadyVisited = priorState.__hcHistoryEntrySeen === true;
+        var internal = false;
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('hc-internal') === '1' && !reload) {
+            internal = true;
+            q.delete('hc-internal');
+            try {
+              history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+            }
+            catch (e) { }
+          }
+        }
+        catch (e) { }
+        try {
+          var last = JSON.parse(sessionStorage.getItem('hc-v3-nav') || 'null');
+          if (last && last.to === location.pathname && Date.now() - last.ts < 12000 && !reload)
+            internal = true;
+        }
+        catch (e) { }
+        var skipIntro = !reload && (internal || backForward || alreadyVisited);
+        window.__hcInternalEntry = skipIntro;
+        if (skipIntro && (internal || backForward || alreadyVisited))
+          document.documentElement.classList.add('hc-nav-arrival');
+        if (!skipIntro)
+          document.documentElement.classList.add('hc-intro');
+        try {
+          var state = history.state && typeof history.state === 'object' ? history.state : {};
+          if (state.__hcHistoryEntrySeen !== true) {
+            history.replaceState(Object.assign({}, state, { __hcHistoryEntrySeen: true }), '', location.href);
+          }
+        }
+        catch (e) { }
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/hc60-base.css">
+    <link rel="stylesheet" href="../css/hc60-polish.css">
+    <link rel="stylesheet" href="../css/hc612-global-future.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div class="loader loader-premium" role="status" aria-label="Cargando HUICHENG" aria-live="off">
+      <div class="loader-globe" aria-hidden="true">
+      </div>
+      <div class="loader-waves" aria-hidden="true">
+      </div>
+      <div class="loader-orbit loader-orbit-a" aria-hidden="true">
+      </div>
+      <div class="loader-orbit loader-orbit-b" aria-hidden="true">
+      </div>
+      <span class="loader-signal loader-signal-1" aria-hidden="true"></span>
+      <span class="loader-signal loader-signal-2" aria-hidden="true"></span>
+      <span class="loader-signal loader-signal-3" aria-hidden="true"></span>
+      <div class="loader-premium-content">
+        <div class="loader-eyebrow">
+          <i aria-hidden="true"></i>
+          GLOBAL PARTNERS / HUICHENG
+          <i aria-hidden="true"></i>
+        </div>
+        <img
+          class="loader-brand"
+          src="../assets/huicheng-logo-negativo-carga.png"
+          alt="HUICHENG — 辉程贸易"
+          width="520"
+          height="171"
+          fetchpriority="high"
+          loading="eager"
+          decoding="async"
+        >
+        <p class="loader-tagline">DE ORIGEN A MERCADO</p>
+        <div class="loader-progress-row">
+          <div class="loader-track" aria-hidden="true">
+            <span class="loader-fill"></span>
+          </div>
+          <span class="loader-percent" aria-label="Progreso de la presentación">0%</span>
+        </div>
+        <div class="loader-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="../index.html" class="logo" aria-label="HUICHENG: inicio"><img src="../assets/huicheng-02.png" alt="HUICHENG" width="1101" height="379" decoding="async" loading="eager"></a>
+        <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+          <a href="../index.html" >Inicio</a>
+          <a href="nosotros.html" >Nosotros</a>
+          <a href="servicios.html" >Soluciones</a>
+          <a href="marcas.html" >Marcas</a>
+          <a href="productos.html" >Productos</a>
+          <a href="global.html" aria-current=page>Global</a>
+          <a href="contacto.html" >Contacto</a>
+        </nav>
+        <a class="nav-cta" href="contacto.html">HABLEMOS <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal"><i></i><i></i><i></i></button>
+      </div>
+      <div class="scroll-line" aria-hidden="true">
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="eyebrow light">05 / HUICHENG GLOBAL PARTNERS</span>
+          <h1>DE ORIGEN<br>A <em>MERCADO GLOBAL.</em></h1>
+          <p>La trayectoria del grupo se apoya en su expansión internacional y en una cadena de valor conectada.</p>
+        </div>
+        <span class="side-number" aria-hidden="true">05</span>
+      </section>
+      <section class="world-feature">
+        <div class="wrap">
+          <div class="head-pair reveal">
+            <div>
+              <span class="eyebrow">CONEXIONES INTERNACIONALES</span>
+              <h2>UNA VISIÓN<br><span class="red">SIN FRONTERAS.</span></h2>
+            </div>
+            <p>Conexiones representativas para visualizar los mercados clave mencionados en la trayectoria corporativa.</p>
+          </div>
+          <div class="hc48-global-experience" id="mapa-interactivo">
+            <div class="hc48-global-copy">
+              <span class="hc48-mini-label">HUICHENG / GLOBAL PARTNERS</span>
+              <h3><span data-hc48-title-prefix>CONEXIONES QUE </span><span data-hc48-title-accent>CREAN VALOR.</span></h3>
+              <p data-hc48-intro>Explora las relaciones entre el origen industrial y los mercados clave mencionados en nuestra trayectoria.</p>
+              <div class="hc48-country-controls" role="group" aria-label="Seleccionar país o visión futura">
+                <button type="button" data-hc48-country-btn="china" aria-pressed="true">01 <strong>CHINA</strong></button>
+                <button type="button" data-hc48-country-btn="ecuador" aria-pressed="false">02 <strong>ECUADOR</strong></button>
+                <button type="button" data-hc48-country-btn="mexico" aria-pressed="false">03 <strong>MÉXICO</strong></button>
+                <button type="button" data-hc48-country-btn="futuro" aria-pressed="false">04 <strong>VISIÓN FUTURA</strong></button>
+              </div>
+              <div class="hc48-country-detail" role="region" aria-live="polite" aria-label="Información de la selección actual">
+                <span data-hc48-kicker>01 / ORIGEN INDUSTRIAL</span>
+                <h4 data-hc48-name>CHINA</h4>
+                <p data-hc48-info>Vínculo con fabricantes y manufactura de origen dentro del modelo de abastecimiento de HUICHENG.</p>
+                <a href="servicios.html" data-hc48-detail-link><span data-hc48-detail-action>CONOCE NUESTRA OPERACIÓN</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="hc48-map-frame">
+              <div class="hc48-map-header">
+                <span class="hc48-live-dot"></span>
+                <span data-hc48-header-main>RED INTERNACIONAL</span>
+                <span data-hc48-header-side>CONEXIONES INTERNACIONALES</span>
+              </div>
+              <div class="hc48-map-stage">
+                <img src="../assets/mapa-mundo.svg" alt="Mapa mundial ilustrativo con China, Ecuador y México" loading="lazy" width="1000" height="440">
+                <svg class="hc48-routes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" aria-label="Mapa de China, Ecuador y México, con una proyección ilustrativa de conexiones futuras">
+                  <defs>
+                    <filter id="hc48-map-glow">
+                      <feGaussianBlur stdDeviation="3" result="blur"/>
+                      <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                      </feMerge>
+                    </filter>
+                    <linearGradient id="hc48-route-gradient">
+                      <stop offset="0" stop-color="#AE192F"/>
+                      <stop offset="1" stop-color="#E2E5E4"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="hc48-arc" data-hc48-arc="ecuador" d="M800 146 Q570 27 273 257" pathLength="100" />
+                  <path class="hc48-arc" data-hc48-arc="mexico" d="M800 146 Q520 -6 203 174" pathLength="100" />
+                  <!-- V6.14 | Visión futura: cada ruta ilustrativa parte de China.
+                       Se conservan los puntos y rutas originales de la presencia actual. -->
+                  <g class="hc612-future-network" aria-hidden="true">
+                    <!-- Rutas independientes; sin conexiones entre destinos. -->
+                    <path class="hc612-future-route" d="M800 146 Q510 -25 203 174" />
+                    <path class="hc612-future-route" d="M800 146 Q573 62 273 257" />
+                    <path class="hc612-future-route" d="M800 146 Q679 61 533 105" />
+                    <path class="hc612-future-route" d="M800 146 Q705 119 624 167" />
+                    <path class="hc612-future-route" d="M800 146 Q687 197 552 284" />
+                    <path class="hc612-future-route" d="M800 146 Q901 222 870 334" />
+
+                    <!-- México y Ecuador reutilizan los marcadores originales. -->
+                    <g class="hc612-future-pin" transform="translate(533 105)">
+                      <circle class="hc612-future-pin-ring" r="18"/>
+                      <circle class="hc612-future-pin-mid" r="8"/>
+                      <circle class="hc612-future-pin-core" r="4"/>
+                      <text class="hc612-future-pin-label" x="13" y="-12">EUROPA</text>
+                    </g>
+                    <g class="hc612-future-pin" transform="translate(624 167)">
+                      <circle class="hc612-future-pin-ring" r="18"/>
+                      <circle class="hc612-future-pin-mid" r="8"/>
+                      <circle class="hc612-future-pin-core" r="4"/>
+                      <text class="hc612-future-pin-label" x="12" y="-14">ORIENTE MEDIO</text>
+                    </g>
+                    <g class="hc612-future-pin" transform="translate(552 284)">
+                      <circle class="hc612-future-pin-ring" r="18"/>
+                      <circle class="hc612-future-pin-mid" r="8"/>
+                      <circle class="hc612-future-pin-core" r="4"/>
+                      <text class="hc612-future-pin-label" x="13" y="-12">ÁFRICA</text>
+                    </g>
+                    <g class="hc612-future-pin" transform="translate(870 334)">
+                      <circle class="hc612-future-pin-ring" r="18"/>
+                      <circle class="hc612-future-pin-mid" r="8"/>
+                      <circle class="hc612-future-pin-core" r="4"/>
+                      <text class="hc612-future-pin-label" x="14" y="-10">AUSTRALIA</text>
+                    </g>
+                  </g>
+                  <g class="hc48-pin hc48-pin-on" role="button" tabindex="0" data-hc48-pin="china" aria-label="Seleccionar China" transform="translate(800 146)">
+                    <circle class="hc48-pin-ring" r="19"/>
+                    <circle class="hc48-pin-mid" r="8"/>
+                    <circle class="hc48-pin-core" r="4"/>
+                    <text x="15" y="-14">
+                      CHINA
+                    </text>
+                  </g>
+                  <g class="hc48-pin" role="button" tabindex="0" data-hc48-pin="ecuador" aria-label="Seleccionar Ecuador" transform="translate(273 257)">
+                    <circle class="hc48-pin-ring" r="18"/>
+                    <circle class="hc48-pin-mid" r="8"/>
+                    <circle class="hc48-pin-core" r="4"/>
+                    <text x="12" y="-14">
+                      ECUADOR
+                    </text>
+                  </g>
+                  <g class="hc48-pin" role="button" tabindex="0" data-hc48-pin="mexico" aria-label="Seleccionar México" transform="translate(203 174)">
+                    <circle class="hc48-pin-ring" r="18"/>
+                    <circle class="hc48-pin-mid" r="8"/>
+                    <circle class="hc48-pin-core" r="4"/>
+                    <text x="12" y="-14">
+                      MÉXICO
+                    </text>
+                  </g>
+                </svg>
+              </div>
+              <div class="hc48-map-footer">
+                <span><i></i> FÁBRICAS</span>
+                <span><i></i> ECOSISTEMA</span>
+                <span><i></i> MERCADOS</span>
+              </div>
+              <p class="hc48-map-disclaimer" data-hc48-map-disclaimer>Mercados vinculados con nuestra trayectoria internacional.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap country-grid">
+          <div class="country reveal">
+            <h3>CHINA</h3>
+            <p>Vinculación directa con la manufactura, fabricantes y origen de la cadena de suministro.</p>
+          </div>
+          <div class="country reveal">
+            <h3>ECUADOR</h3>
+            <p>Mercado clave mencionado en la consolidación operativa de HUICHENG desde 2017.</p>
+          </div>
+          <div class="country reveal">
+            <h3>MÉXICO</h3>
+            <p>Mercado clave mencionado junto a Ecuador en la trayectoria del grupo.</p>
+          </div>
+        </div>
+      </section>
+      <section class="closing">
+        <div class="wrap">
+          <div>
+            <span class="over">CONVERSACIONES QUE MUEVEN MERCADOS</span>
+            <h2>EL MUNDO ES<br>NUESTRA CONEXIÓN.</h2>
+          </div>
+          <div>
+            <p>Conversemos sobre operaciones, marcas y oportunidades de colaboración.</p>
+            <a class="btn btn-white" href="contacto.html">CONTACTAR HUICHENG <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img class="footer-logo" src="../assets/huicheng-02.png" alt="HUICHENG" width="1101" height="379" decoding="async">
+            <p>Plataforma integral de manufactura, abastecimiento y conexiones internacionales.</p>
+            <span class="over" style="color:#929da2">GLOBAL PARTNERS · 2026</span>
+          </div>
+          <div class="footer-nav">
+            <strong>EXPLORA</strong>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Soluciones</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="productos.html">Productos</a>
+            <a href="global.html">Presencia global</a>
+          </div>
+          <div class="footer-nav">
+            <strong>CONOCE MÁS</strong>
+            <a href="contacto.html">Contacto</a>
+            <a href="../index.html">Volver al inicio</a>
+            <a href="productos.html">Catálogo de productos</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 HUICHENG. Todos los derechos reservados.</span>
+          <span>Manufactura · Abastecimiento · Operaciones internacionales</span>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/app.js" defer>
+    </script>
+    <script src="../js/efectos-3d.js" defer>
+    </script>
+    <script src="../js/v48-experiencias.js" defer>
+    </script>
+    <script src="../js/hc49-visor.js" defer>
+    </script>
+    <script src="../js/hc49-cursor.js" defer>
+    </script>
+  </body>
+</html>
